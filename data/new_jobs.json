@@ -1,6 +1,32 @@
 {
  "date": "2026-12-15",
- "raw_count": 9008,
- "new_count": 0,
- "jobs": {}
+ "raw_count": 9062,
+ "new_count": 1,
+ "jobs": {
+  "hf-25a522085f": {
+   "added": "2026-12-15",
+   "company": "Deloitte Shared Services India LLP",
+   "role": "Senior Consultant | Flutter | Mumbai | Engineering | Platform Development & Integration",
+   "url": "https://southasiacareers.deloitte.com/job/Mumbai-Senior-Consultant-Flutter-Mumbai-Engineering-Platform-Development-&-Integration/61681144/",
+   "location": "Mumbai, IN",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "B",
+   "exp": "5-8 yrs",
+   "jd": "Job Description: Flutter Senior Developer Location: [Mumbai/Hyderabad] Experience: 5-8 Years Role Type: Full-time Job Summary Job Description: We are looking for an experienced Flutter Developer with [ 3+ ] years of experience in a developer position. This role will be responsible for designing, developing high-quality cross-platform web /mobile applications using flutter and delivering robust solutions with our team of designers and developers. Job Responsibilities: \u2022 Creating cross-platform mobile apps using the Flutter framework \u2022 Writing clean, efficient, and robust Flutter code for iOS and Android \u2022 Working in a team of other developers and designers, sharing ideas and developing cross platform mobile applications \u2022 Improving Flutter app performance and user experience across different devices \u2022 Conducting Flutter code reviews and providing code quality and standards compliance \u2022 Connecting Flutter apps with external services and APIs tailored for mobile platforms \u2022 Resolving technical issues in Flutter applications \u2022 Handling Flutter app deployment to different stores and environments \u2022 Being involved in Flutter-related processes of agile development Required Skills: \u2022 3+ years of work experience in a similar position \u2022 Solid understanding of mobile Android/iOS, Flutter and Dart \u2013 is a must \u2022 Familiarity with mobile databases like SQLite, Realm, or Firebase \u2022 Knowledge and application of SOLID principles, algorithms, and design patterns in Flutter development \u2022 Understanding of mobile UI/UX standards and best practices for both iOS and Android platforms \u2022 Experience integrating APIs and utilizing third-party libraries within Flutter applications \u2022 Understanding of mobile security protocols and experience with secure coding practices \u2022 Familiarity with continuous integration and delivery methodologies in mobile app development \u2022 Demonstrated commitment to staying updated on emerging Flutter technologies and industry best practices \u2022 Prior experience with Next.js, TypeScript, and Expo would be a plus \u2022 Excellent communication and collaboration abilities, with a proven track record of working effectively within a team environment \u2022 Strong analytical and problem-solving skills, dedicated to delivering high-quality solutions \u2022 Proficiency in English is required. Education Qualification : Any Graduate Degree",
+   "mustHave": [
+    "Flutter",
+    "Dart",
+    "Firebase",
+    "SOLID",
+    "SQLite",
+    "TypeScript"
+   ],
+   "goodToHave": [],
+   "source": "Auto: HFJobs",
+   "applyType": "HFJobs",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-15. Posted: 2026-12-14."
+  }
+ }
 }
