@@ -19,10 +19,10 @@ greenhouse/growwreferrals: 7
 greenhouse/groww: 9
 greenhouse/capco: 694
 greenhouse/talkdesk2: 41
-greenhouse/razorpaysoftwareprivatelimited: 24
+greenhouse/razorpaysoftwareprivatelimited: 25
 greenhouse/databricks: 791
 lever/cred: 8
-lever/jobgether: 4107
+lever/jobgether: 4128
 lever/smart-working-solutions: 6
 lever/weekdayworks: 60
 lever/xagroup: 404
@@ -38,15 +38,15 @@ workable/youtrip: 64
 smartrecruiters/Attain1: 0
 smartrecruiters/Avaloq: 0
 recruitee/ember: 18
-indeed 'flutter developer' India: 15
+indeed 'flutter developer' India: 16
 indeed 'flutter developer' Mumbai: 0
-indeed 'flutter developer' Bengaluru: 3
+indeed 'flutter developer' Bengaluru: 1
 indeed 'flutter developer' Pune: 0
 indeed 'flutter developer' Hyderabad: 1
 indeed 'flutter developer' Remote: 1
 indeed 'senior flutter' India: 6
 indeed 'senior flutter' Mumbai: 0
-indeed 'senior flutter' Bengaluru: 0
+indeed 'senior flutter' Bengaluru: 1
 indeed 'senior flutter' Pune: 0
 indeed 'senior flutter' Hyderabad: 0
 indeed 'senior flutter' Remote: 1
@@ -62,7 +62,7 @@ indeed 'android developer' Bengaluru: 11
 indeed 'android developer' Pune: 0
 indeed 'android developer' Hyderabad: 2
 indeed 'android developer' Remote: 1
-indeed 'ios developer' India: 43
+indeed 'ios developer' India: 34
 indeed 'ios developer' Mumbai: 2
 indeed 'ios developer' Bengaluru: 6
 indeed 'ios developer' Pune: 0
@@ -70,60 +70,60 @@ indeed 'ios developer' Hyderabad: 1
 indeed 'ios developer' Remote: 1
 indeed 'mobile developer' India: 21
 indeed 'mobile developer' Mumbai: 0
-indeed 'mobile developer' Bengaluru: 6
+indeed 'mobile developer' Bengaluru: 1
 indeed 'mobile developer' Pune: 0
 indeed 'mobile developer' Hyderabad: 2
 indeed 'mobile developer' Remote: 1
 indeed 'mobile engineer' India: 60
-indeed 'mobile engineer' Mumbai: 9
-indeed 'mobile engineer' Bengaluru: 52
+indeed 'mobile engineer' Mumbai: 10
+indeed 'mobile engineer' Bengaluru: 40
 indeed 'mobile engineer' Pune: 4
 indeed 'mobile engineer' Hyderabad: 13
 indeed 'mobile engineer' Remote: 3
 linkedin 'flutter developer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter developer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter developer' Bengaluru: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter developer' Mumbai: 7
+linkedin 'flutter developer' Bengaluru: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'flutter developer' Pune: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter developer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter developer' Hyderabad: 14
 linkedin 'flutter developer' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'senior flutter' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'senior flutter' Mumbai: 7
-linkedin 'senior flutter' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'senior flutter' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'senior flutter' Bengaluru: 40 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'senior flutter' Pune: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'senior flutter' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'senior flutter' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter engineer' India: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'senior flutter' Hyderabad: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'senior flutter' Remote: 30 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter engineer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'flutter engineer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter engineer' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter engineer' Bengaluru: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'flutter engineer' Pune: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'flutter engineer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter engineer' Remote: 40 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter engineer' Remote: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'android developer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'android developer' Mumbai: 9
+linkedin 'android developer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'android developer' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'android developer' Pune: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'android developer' Hyderabad: 21
+linkedin 'android developer' Pune: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'android developer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'android developer' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'ios developer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'ios developer' Mumbai: 8
+linkedin 'ios developer' India: 58 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'ios developer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'ios developer' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'ios developer' Pune: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'ios developer' Hyderabad: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'ios developer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'ios developer' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile developer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile developer' Mumbai: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile developer' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile developer' India: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile developer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile developer' Bengaluru: 30 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'mobile developer' Pune: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile developer' Hyderabad: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile developer' Remote: 30 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile developer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile developer' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'mobile engineer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile engineer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile engineer' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile engineer' Mumbai: 27
+linkedin 'mobile engineer' Bengaluru: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'mobile engineer' Pune: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile engineer' Hyderabad: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile engineer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'mobile engineer' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 naukri 'flutter developer' India: 60
-naukri 'flutter developer' Mumbai: 14
+naukri 'flutter developer' Mumbai: 15
 naukri 'flutter developer' Bengaluru: 23
 naukri 'flutter developer' Pune: 15
 naukri 'flutter developer' Hyderabad: 16
@@ -140,21 +140,23 @@ naukri 'flutter engineer' Hyderabad: 1
 naukri 'android developer' India: 60
 naukri 'android developer' Mumbai: 19
 naukri 'android developer' Bengaluru: 60
-naukri 'android developer' Pune: 29
-naukri 'android developer' Hyderabad: 27
+naukri 'android developer' Pune: 28
+naukri 'android developer' Hyderabad: 26
 naukri 'ios developer' India: 60
 naukri 'ios developer' Mumbai: 21
 naukri 'ios developer' Bengaluru: 60
-naukri 'ios developer' Pune: 27
-naukri 'ios developer' Hyderabad: 27
+naukri 'ios developer' Pune: 26
+naukri 'ios developer' Hyderabad: 26
 naukri 'mobile developer' India: 60
 naukri 'mobile developer' Mumbai: 31
 naukri 'mobile developer' Bengaluru: 60
-naukri 'mobile developer' Pune: 38
-naukri 'mobile developer' Hyderabad: 35
+naukri 'mobile developer' Pune: 37
+naukri 'mobile developer' Hyderabad: 34
 naukri 'mobile engineer' India: 60
 naukri 'mobile engineer' Mumbai: 14
 naukri 'mobile engineer' Bengaluru: 35
 naukri 'mobile engineer' Pune: 15
 naukri 'mobile engineer' Hyderabad: 24
-raw=8964 new=21 skipped=8916
+hf_dataset: jobs_0.parquet failed: 404 Client Error: Not Found for url: https://huggingface.co/datasets/feder-cr/jobs/resolve/main/library/jobs_0.parquet
+hf_dataset: jobs_1.parquet failed: 404 Client Error: Not Found for url: https://huggingface.co/datasets/feder-cr/jobs/resolve/main/library/jobs_1.parquet
+raw=9008 new=0 skipped=9008
