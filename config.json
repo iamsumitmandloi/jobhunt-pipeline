@@ -28,7 +28,9 @@
   "linkedin_fetch_description": true
  },
  "title_must_match": "\\b(flutter|dart|android|ios|mobile|react native|kotlin multiplatform|kmp|swift|swiftui)\\b",
- "title_exclude": "\\b(intern|internship|fresher|trainee|junior|jr|qa|test|tester|sdet|manager|designer|sales|marketing|recruiter|recruitment|support|data|devops|principal|director|vp|specialist|analyst|lead generation|expert|advogado|analista)\\b|\\b(engineer|developer|sde)\\s*[-–]?\\s*(i|1)\\b(?![iv\\d])|\\bsde\\s*[-–]?\\s*(i|1)\\b(?!i)|backend only|automation|appium|selenium|kernel|c\\+\\+|framework|automotive|\\bxr\\b|associate|chapter lead",
+ "title_exclude": "\\b(intern|internship|fresher|trainee|junior|jr|qa|test|tests|testing|tester|graphics|embedded|sdet|manager|designer|sales|marketing|recruiter|recruitment|support|data|devops|principal|director|vp|specialist|analyst|lead generation|expert|advogado|analista)\\b|\\b(engineer|developer|sde)\\s*[-\u2013]?\\s*(i|1)\\b(?![iv\\d])|\\bsde\\s*[-\u2013]?\\s*(i|1)\\b(?!i)|backend only|automation|appium|selenium|kernel|c\\+\\+|framework|automotive|\\bxr\\b|associate|chapter lead",
+ "require_keyword": "\\bflutter\\b",
+ "require_keyword_note": "Regex checked against title + job description. Set to \"\" to let native-only jobs through again.",
  "location_ok": "india|bengaluru|bangalore|mumbai|pune|hyderabad|chennai|delhi|gurgaon|gurugram|noida|thane|navi mumbai|ahmedabad|kolkata|indore|remote|anywhere|worldwide|apac|asia",
  "allow_foreign": true,
  "min_years": 3,
@@ -90,5 +92,15 @@
   "AWS",
   "GCP"
  ],
- "max_monthly_pay_floor": 60000
+ "max_monthly_pay_floor": 60000,
+ "hf_dataset": {
+  "enabled": true,
+  "hours_old": 36,
+  "max_chunks": 3,
+  "countries": [
+   "india",
+   "in"
+  ],
+  "allow_remote_anywhere": true
+ }
 }

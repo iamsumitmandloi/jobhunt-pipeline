@@ -57,6 +57,8 @@ def is_fit(cfg, job):
     t = job["role"].lower()
     if not re.search(cfg["title_must_match"], t, re.I): return False, "title"
     if re.search(cfg["title_exclude"], t + " "): return False, "title-excluded"
+    kw = cfg.get("require_keyword")
+    if kw and not re.search(kw, t + " " + (job.get("jd") or ""), re.I): return False, "no-keyword"
     loc = (job.get("location") or "").lower()
     if not cfg.get("allow_foreign") and loc.strip() and not re.search(cfg["location_ok"], loc):
         return False, "location"
@@ -70,7 +72,7 @@ def is_fit(cfg, job):
     return True, ""
 
 PREFIX = {"Greenhouse": "gh", "Lever": "lv", "Ashby": "ab", "Workable": "wk", "Smartrecruiters": "sr", "SmartRecruiters": "sr",
-          "Recruitee": "rc", "Indeed": "in", "Linkedin": "li", "Naukri": "nk", "Glassdoor": "gd", "Bayt": "by"}
+          "Recruitee": "rc", "Indeed": "in", "Linkedin": "li", "Naukri": "nk", "Glassdoor": "gd", "Bayt": "by", "HFJobs": "hf"}
 
 def to_doc(cfg, job, today):
     rt = role_type(job["role"], job.get("jd"))

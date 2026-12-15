@@ -1,5 +1,5 @@
 """Morning run: fetch boards + ATS feeds, filter, dedupe against tracker export, write data/new_jobs.json.
-Usage: python src/run.py [--tracker data/tracker_export.json] [--no-boards] [--no-ats]"""
+Usage: python src/run.py [--tracker data/tracker_export.json] [--no-boards] [--no-ats] [--no-hf]"""
 import json, sys, os, argparse, datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
 from normalize import build
@@ -8,6 +8,7 @@ from ats import fetch_all, fill_smartrecruiters_jd
 ap = argparse.ArgumentParser()
 ap.add_argument("--tracker", default="data/tracker_export.json")
 ap.add_argument("--no-boards", action="store_true"); ap.add_argument("--no-ats", action="store_true")
+ap.add_argument("--no-hf", action="store_true")
 a = ap.parse_args()
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cfg = json.load(open(os.path.join(root, "config.json")))
@@ -27,6 +28,9 @@ if not a.no_ats:
 if not a.no_boards:
     from boards import fetch_boards
     raw += fetch_boards(cfg, log)
+if not a.no_hf:
+    from hf_dataset import fetch_hf
+    raw += fetch_hf(cfg, log)
 
 new, skipped = build(cfg, raw, tracker)
 os.makedirs(os.path.join(root, "data"), exist_ok=True)
