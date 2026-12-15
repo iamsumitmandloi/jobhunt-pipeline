@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "15 0 * * *"   # 05:45 IST daily
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["src/**", "config.json", ".github/workflows/**"]
 permissions:
   contents: write
 jobs:
