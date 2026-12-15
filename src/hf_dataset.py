@@ -58,6 +58,12 @@ def to_jobs(df):
     return out
 
 
+def build_dir(manifest):
+    """Chunks live in library/builds/jobs-YYYYMMDD-HHMMSS/, named after the manifest's built_at."""
+    ts = _ts(manifest.get("built_at", ""))
+    return f"builds/jobs-{ts:%Y%m%d-%H%M%S}/" if ts else ""
+
+
 def fetch_hf(cfg, log, session=None):
     hcfg = cfg.get("hf_dataset", {})
     if not hcfg.get("enabled"):
@@ -69,10 +75,11 @@ def fetch_hf(cfg, log, session=None):
         log.append(f"hf_dataset: manifest failed: {e}")
         return []
     names = pick_chunks(manifest, hcfg.get("hours_old", cfg["jobspy"]["hours_old"]), hcfg.get("max_chunks", 3))
+    folder = build_dir(manifest)
     jobs = []
     for name in names:
         try:
-            resp = s.get(BASE + name, timeout=300)
+            resp = s.get(BASE + folder + name, timeout=300)
             resp.raise_for_status()
             df = pd.read_parquet(io.BytesIO(resp.content), columns=COLS)
         except Exception as e:
