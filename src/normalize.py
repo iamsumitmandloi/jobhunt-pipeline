@@ -22,7 +22,7 @@ def role_type(role, jd):
 
 def years(jd):
     m = re.findall(r"(\d{1,2})\s*(?:\+|-|–|to)?\s*(\d{1,2})?\s*\+?\s*(?:years|yrs)", (jd or "").lower())
-    vals = [(int(a), int(b) if b else None) for a, b in m if 0 < int(a) < 20]
+    vals = [(int(a), int(b) if b else None) for a, b in m if 0 <= int(a) < 20 and (int(a) > 0 or b)]
     return vals[0] if vals else None
 
 def split_sections(jd):
@@ -55,14 +55,18 @@ def fit_grade(job, rt, yrs):
 
 def is_fit(cfg, job):
     t = job["role"].lower()
-    if not re.search(cfg["title_must_match"], t): return False, "title"
+    if not re.search(cfg["title_must_match"], t, re.I): return False, "title"
     if re.search(cfg["title_exclude"], t + " "): return False, "title-excluded"
-    loc = (job.get("location", "") + " " + (job.get("workplace") or "")).lower()
-    if loc.strip() and not re.search(cfg["location_ok"], loc) and "remote" not in job.get("jd", "")[:800].lower():
+    loc = (job.get("location") or "").lower()
+    if not cfg.get("allow_foreign") and loc.strip() and not re.search(cfg["location_ok"], loc):
         return False, "location"
-    y = years(job.get("jd"))
+    y = years(job.get("jd")) or years((job.get("url") or "").replace("-", " "))
     if y and (y[0] > cfg["max_years"] or (y[1] and y[1] < cfg["min_years"])): return False, f"years {y}"
     if re.search(r"react native", t) and "flutter" not in t: return False, "react-native-only"
+    jd = (job.get("jd") or "")
+    if re.search(r"\bfreshers?\b|0\s*(?:-|–|to)\s*[12]\s*(?:years|yrs)", jd.lower()[:3000]): return False, "junior-jd"
+    pay = [int(float(x.replace(",", ""))) for x in re.findall(r"₹\s*([\d,]+(?:\.\d+)?)[^\n₹]{0,25}?(?:-\s*₹\s*[\d,\.]+\s*)?per month", jd)]
+    if pay and max(pay) < cfg.get("max_monthly_pay_floor", 0): return False, "low-pay"
     return True, ""
 
 PREFIX = {"Greenhouse": "gh", "Lever": "lv", "Ashby": "ab", "Workable": "wk", "Smartrecruiters": "sr", "SmartRecruiters": "sr",
