@@ -1,0 +1,31 @@
+{
+  "_note": "ATS boards to read every run. 'seen' = slug proven by a live job URL found 15 Dec 2026; 'guess' = likely slug, not verified, auto-dropped after it 404s. Add any company here; the run also discovers new slugs from search results.",
+  "greenhouse": [
+    {"slug": "tide", "src": "seen"}, {"slug": "nascompany", "src": "seen"}, {"slug": "degreed", "src": "seen"},
+    {"slug": "pistontechnologies", "src": "seen"}, {"slug": "banyansoftware", "src": "seen"}, {"slug": "invertase", "src": "seen", "eu": true},
+    {"slug": "expressvpn", "src": "seen"}, {"slug": "aspire", "src": "seen"}, {"slug": "instawork", "src": "seen"},
+    {"slug": "headoutcareers", "src": "seen"}, {"slug": "emergentlabsinc", "src": "seen"}, {"slug": "thoughtworksreferral", "src": "seen"},
+    {"slug": "glance", "src": "seen"}, {"slug": "udemybedi", "src": "seen"}, {"slug": "upwork", "src": "seen"},
+    {"slug": "founderandlightning", "src": "seen", "eu": true}, {"slug": "apadmi", "src": "seen", "eu": true},
+    {"slug": "growwreferrals", "src": "seen", "eu": true}, {"slug": "groww", "src": "seen"}, {"slug": "capco", "src": "seen"}, {"slug": "talkdesk2", "src": "seen"},
+    {"slug": "phonepe", "src": "guess"}, {"slug": "razorpaysoftwareprivatelimited", "src": "guess"}, {"slug": "postman", "src": "guess"},
+    {"slug": "browserstack", "src": "guess"}, {"slug": "rippling", "src": "guess"}, {"slug": "databricks", "src": "guess"}
+  ],
+  "lever": [
+    {"slug": "cred", "src": "seen"}, {"slug": "jobgether", "src": "seen"}, {"slug": "smart-working-solutions", "src": "seen"},
+    {"slug": "weekdayworks", "src": "seen"}, {"slug": "xagroup", "src": "seen"},
+    {"slug": "meesho", "src": "guess"}, {"slug": "zeta", "src": "guess"}, {"slug": "jupiter-money", "src": "guess"}, {"slug": "paytm", "src": "guess"}
+  ],
+  "ashby": [
+    {"slug": "FlutterFlow", "src": "seen"}, {"slug": "supabase", "src": "guess"}, {"slug": "ramp", "src": "guess"}, {"slug": "zepto", "src": "guess"}
+  ],
+  "workable": [
+    {"slug": "weekday-1", "src": "seen"}, {"slug": "netguru", "src": "seen"}, {"slug": "youtrip", "src": "seen"}
+  ],
+  "smartrecruiters": [
+    {"slug": "Attain1", "src": "seen"}, {"slug": "Avaloq", "src": "seen"}
+  ],
+  "recruitee": [
+    {"slug": "ember", "src": "seen"}
+  ]
+}

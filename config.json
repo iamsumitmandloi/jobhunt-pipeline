@@ -1,0 +1,17 @@
+{
+  "search_terms": ["flutter developer", "senior flutter", "flutter engineer", "android developer", "ios developer", "mobile developer", "mobile engineer"],
+  "jobspy": {
+    "sites": ["indeed", "linkedin", "naukri", "glassdoor", "bayt"],
+    "locations": ["India", "Mumbai", "Bengaluru", "Pune", "Hyderabad", "Remote"],
+    "country_indeed": "India",
+    "hours_old": 36,
+    "results_wanted": 60,
+    "linkedin_fetch_description": true
+  },
+  "title_must_match": "flutter|dart|android|ios|mobile|react native|kotlin multiplatform|kmp|swift",
+  "title_exclude": "intern|fresher|trainee|junior|qa|test|sdet|manager|product designer|sales|marketing|recruit|support|data |devops|backend only|principal|director|vp ",
+  "location_ok": "india|bengaluru|bangalore|mumbai|pune|hyderabad|chennai|delhi|gurgaon|gurugram|noida|thane|navi mumbai|ahmedabad|kolkata|indore|remote|anywhere|worldwide|apac|asia",
+  "min_years": 3,
+  "max_years": 9,
+  "skills": ["Flutter", "Dart", "Bloc", "Provider", "Riverpod", "GetX", "MobX", "Kotlin", "Java", "Swift", "SwiftUI", "Objective-C", "Jetpack Compose", "Android SDK", "iOS SDK", "React Native", "Firebase", "REST", "GraphQL", "WebSocket", "gRPC", "MethodChannel", "Platform channels", "Pigeon", "FFI", "CI/CD", "Fastlane", "Codemagic", "GitHub Actions", "Unit testing", "Widget testing", "Integration testing", "Clean Architecture", "MVVM", "SOLID", "Performance optimisation", "App Store", "Play Store", "Push notifications", "Maps", "BLE", "Payments", "Offline-first", "SQLite", "Hive", "Isar", "Drift", "Dio", "go_router", "Animations", "Kotlin Multiplatform", "TypeScript", "Node.js", "AWS", "GCP"]
+}

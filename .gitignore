@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# personal tracker export stays local, never in this public repo
+data/tracker_export.json
