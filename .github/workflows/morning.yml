@@ -2,6 +2,7 @@ name: morning-job-fetch
 on:
   schedule:
     - cron: "15 0 * * *"   # 05:45 IST daily
+    - cron: "7 2 * * *"    # 07:37 IST backup, in case GitHub drops the first; dedupe stops repeats
   workflow_dispatch: {}
   push:
     branches: [main]
