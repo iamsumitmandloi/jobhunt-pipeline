@@ -1,32 +1,66 @@
 {
- "date": "2026-12-15",
- "raw_count": 9062,
- "new_count": 1,
+ "date": "2026-12-16",
+ "raw_count": 8290,
+ "new_count": 2,
  "jobs": {
-  "hf-25a522085f": {
-   "added": "2026-12-15",
-   "company": "Deloitte Shared Services India LLP",
-   "role": "Senior Consultant | Flutter | Mumbai | Engineering | Platform Development & Integration",
-   "url": "https://southasiacareers.deloitte.com/job/Mumbai-Senior-Consultant-Flutter-Mumbai-Engineering-Platform-Development-&-Integration/61681144/",
-   "location": "Mumbai, IN",
-   "workplace": "onsite",
-   "roleType": "flutter",
+  "lv-b51949139b": {
+   "added": "2026-12-16",
+   "company": "jobgether",
+   "role": "Senior Mobile App Developer",
+   "url": "https://jobs.lever.co/jobgether/a6b9dd54-ac36-4a41-8b37-3f6e1b5cd701",
+   "location": "Brazil",
+   "workplace": "remote",
+   "roleType": "mobile",
    "fit": "B",
-   "exp": "5-8 yrs",
-   "jd": "Job Description: Flutter Senior Developer Location: [Mumbai/Hyderabad] Experience: 5-8 Years Role Type: Full-time Job Summary Job Description: We are looking for an experienced Flutter Developer with [ 3+ ] years of experience in a developer position. This role will be responsible for designing, developing high-quality cross-platform web /mobile applications using flutter and delivering robust solutions with our team of designers and developers. Job Responsibilities: \u2022 Creating cross-platform mobile apps using the Flutter framework \u2022 Writing clean, efficient, and robust Flutter code for iOS and Android \u2022 Working in a team of other developers and designers, sharing ideas and developing cross platform mobile applications \u2022 Improving Flutter app performance and user experience across different devices \u2022 Conducting Flutter code reviews and providing code quality and standards compliance \u2022 Connecting Flutter apps with external services and APIs tailored for mobile platforms \u2022 Resolving technical issues in Flutter applications \u2022 Handling Flutter app deployment to different stores and environments \u2022 Being involved in Flutter-related processes of agile development Required Skills: \u2022 3+ years of work experience in a similar position \u2022 Solid understanding of mobile Android/iOS, Flutter and Dart \u2013 is a must \u2022 Familiarity with mobile databases like SQLite, Realm, or Firebase \u2022 Knowledge and application of SOLID principles, algorithms, and design patterns in Flutter development \u2022 Understanding of mobile UI/UX standards and best practices for both iOS and Android platforms \u2022 Experience integrating APIs and utilizing third-party libraries within Flutter applications \u2022 Understanding of mobile security protocols and experience with secure coding practices \u2022 Familiarity with continuous integration and delivery methodologies in mobile app development \u2022 Demonstrated commitment to staying updated on emerging Flutter technologies and industry best practices \u2022 Prior experience with Next.js, TypeScript, and Expo would be a plus \u2022 Excellent communication and collaboration abilities, with a proven track record of working effectively within a team environment \u2022 Strong analytical and problem-solving skills, dedicated to delivering high-quality solutions \u2022 Proficiency in English is required. Education Qualification : Any Graduate Degree",
+   "exp": "",
+   "jd": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Mobile App Developer based in Brazil.\nThe Senior Mobile App Developer will lead the development and delivery of a cross-platform mobile application using Capacitor, Ionic, React, and TypeScript. Working directly with the CEO, this role offers significant technical ownership and the opportunity to shape key product and engineering decisions. The successful candidate will build, release, and maintain mobile applications across both iOS and Android platforms, ensuring a reliable and polished user experience. Responsibilities span mobile integrations, app store compliance, device capabilities, security, and performance. This is an independent, hands-on engineering position suited to someone who can turn product goals into practical technical solutions. The environment values clear communication, initiative, flexibility, and the ability to deliver without extensive project management oversight.\n\nAccountabilities\n- \nDesign, develop, and ship cross-platform mobile applications using Capacitor or Ionic, React, and TypeScript.\n\n- \nManage end-to-end application releases for both the Apple App Store and Google Play Store.\n\n- \nHandle App Store review processes, including addressing rejections, managing Apple privacy labels, and completing Google's Data Safety forms.\n\n- \nImplement and maintain mobile features such as push notifications through APNs and FCM, camera and photo library permissions, deep linking, and offline functionality.\n\n- \nIntegrate mobile applications with existing backend services, including authentication, token management, pagination, and file uploads.\n\n- \nWork directly with the CEO to understand product objectives, evaluate technical options, and recommend effective solutions.\n\n- \nUse Xcode and Android Studio to build, test, debug, and maintain mobile applications.\n\n- \nDevelop custom native integrations and lightweight Swift or Kotlin plugins when required.\n\n- \nContribute to technical architecture decisions, including how web code is bundled or remotely delivered within a Capacitor application.\n\n- \nIdentify and address technical weaknesses in existing codebases, including applications developed with AI-assisted tools.\n\n- \nEnsure mobile applications meet platform requirements and deliver reliable, secure, and user-friendly experiences.\n\nRequirements:\n\n- \nAt least five years of professional experience developing production applications with React and TypeScript.\n\n- \nDemonstrated experience personally shipping at least two Capacitor or Ionic applications to both the Apple App Store and Google Play Store, with the ability to showcase the applications and explain individual contributions.\n\n- \nEnd-to-end experience managing App Store submissions and reviews, including handling rejections, Apple privacy labels, and Google Data Safety requirements.\n\n- \nHands-on expertise implementing push notifications on iOS and Android using APNs and Firebase Cloud Messaging (FCM).\n\n- \nExperience working with camera and photo library permissions, deep links, and offline application behavior.\n\n- \nProven ability to integrate mobile clients with existing backend systems, covering authentication, token handling, pagination, and file uploads.\n\n- \nComfortable working with Xcode and Android Studio, with the ability to develop small native plugins using Swift or Kotlin when necessary.\n\n- \nStrong independent problem-solving skills and the ability to take ownership of technical delivery without relying on a product manager or predefined ticket backlog.\n\n- \nExcellent communication skills, including the ability to explain technical trade-offs clearly and provide practical recommendations to non-technical stakeholders.\n\n- \nAdditional advantages:\n\n- \nExperience using Next.js within a Capacitor application, including architectural decisions around bundled versus remotely hosted web code.\n\n- \nExperience developing applications involving children's or family data, with an understanding of the associated privacy and compliance requirements.\n\n- \nPrevious experience implementing payment functionality in mobile applications.\n\n- \nExperience taking ownership of and improving existing AI-assisted codebases.\n\n- \nCandidates whose experience is limited to React Native or Flutter, without having personally released Capacitor or Ionic applications, will not meet the core technical requirements.\n\nBenefits:\n\n- \nFully remote working arrangement, with optional office access.\n\n- \nFlexible working hours, allowing you to organize your own schedule.\n\n- \nMarket-competitive compensation, paid in USD.\n\n- \nStrong opportunities for learning, professional development, and career growth.\n\n- \nDirect collaboration with the CEO and substantial ownership of technical decisions.\nHow Jobgether works:\nWe use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.\nWe appreciate your interest and wish you the best!\n\u00a0Why Apply Through Jobgether?\u00a0\n\u00a0\nData Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.\n\u00a0\n\u00a0\n#LI-CL1\n",
    "mustHave": [
     "Flutter",
-    "Dart",
+    "Kotlin",
+    "Swift",
+    "React Native",
     "Firebase",
-    "SOLID",
-    "SQLite",
+    "App Store",
+    "Play Store",
+    "Push notifications",
     "TypeScript"
    ],
    "goodToHave": [],
-   "source": "Auto: HFJobs",
-   "applyType": "HFJobs",
+   "source": "Auto: Lever",
+   "applyType": "Company site",
    "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-15. Posted: 2026-12-14."
+   "notes": "Found by the morning pipeline 2026-12-16. Posted: 2026-12-16."
+  },
+  "in-85903cd77a": {
+   "added": "2026-12-16",
+   "company": "Kovan Technology Solutions",
+   "role": "Mobile Developer",
+   "url": "https://in.indeed.com/viewjob?jk=0c7ee79a240e7321",
+   "location": "TN, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "B",
+   "exp": "3-5 yrs",
+   "jd": "**Position:** Mobile Developer  \n**Experience:** 3\u20135 Years  \n**Employment Type:** Full-Time  \n**Work Location:** Coimbatore\n\nJob Summary\n\nWe are looking for a skilled and experienced Mobile Developer with 3\u20135 years of experience in designing, developing, and maintaining mobile applications. The ideal candidate should have hands-on experience in mobile application development, a strong understanding of programming concepts, and the ability to build scalable, user-friendly, and high-performance applications for Android and/or iOS platforms.\n\nRoles & Responsibilities\n\n* Design, develop, test, and maintain mobile applications for Android and/or iOS platforms.\n* Build responsive, user-friendly, and high-performance mobile application interfaces.\n* Write clean, reusable, scalable, and maintainable code.\n* Integrate RESTful APIs and third-party services into mobile applications.\n* Collaborate with UI/UX designers, backend developers, and other team members to deliver application features.\n* Identify, troubleshoot, and resolve application bugs and performance issues.\n* Implement security best practices and ensure data protection within mobile applications.\n* Participate in code reviews, testing, debugging, and deployment activities.\n* Optimize application performance, usability, and compatibility across different devices.\n* Stay updated with emerging mobile development technologies, frameworks, and industry best practices.\n\nRequired Skills & Qualifications\n\n* 3\u20135 years of hands-on experience in mobile application development.\n* Strong proficiency in at least one mobile development technology:\n* Android \u2013 Kotlin / Java\n* iOS \u2013 Swift\n* Cross-platform \u2013 Flutter / React Native\n* Experience with REST APIs, JSON, and third-party API integrations.\n* Good understanding of mobile application architecture and design patterns.\n* Experience with Git or other version control systems.\n* Familiarity with Firebase, push notifications, and mobile app debugging tools.\n* Understanding of UI/UX principles and responsive mobile design.\n* Knowledge of application testing, debugging, and performance optimization.\n* Ability to work independently and collaboratively in a team environment.\n* Strong problem-solving and communication skills.\n\nPreferred Qualifications\n\n* Experience publishing and maintaining applications on Google Play Store or Apple App Store.\n* Knowledge of CI/CD pipelines and mobile application deployment processes.\n* Experience with cloud services and backend integrations.\n* Familiarity with Agile/Scrum development methodologies.\n\nEducation\n\nBachelor's degree in Computer Science, Information Technology, Software Engineering, or a related field, or equivalent practical experience.\n\nThanks & Regards  \nShabari M  \nHR Operations and Compliance Specialist  \nshabari@kovantech.com\n\nWork Location: In person",
+   "mustHave": [
+    "Flutter",
+    "Kotlin",
+    "Java",
+    "Swift",
+    "React Native",
+    "Firebase",
+    "REST",
+    "Push notifications"
+   ],
+   "goodToHave": [
+    "CI/CD",
+    "App Store",
+    "Play Store"
+   ],
+   "source": "Auto: Indeed",
+   "applyType": "Indeed",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-16. Posted: 2026-12-15."
   }
  }
 }
