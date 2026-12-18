@@ -1,8 +1,8 @@
 {
  "date": "2026-12-18",
- "runs": 1,
- "raw_count": 8489,
- "new_count": 12,
+ "runs": 2,
+ "raw_count": 17056,
+ "new_count": 14,
  "jobs": {
   "in-ef7238391f": {
    "added": "2026-12-18",
@@ -303,6 +303,48 @@
    ],
    "source": "Auto: HFJobs",
    "applyType": "HFJobs",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-18. Posted: 2026-12-18."
+  },
+  "in-6681289f1c": {
+   "added": "2026-12-18",
+   "company": "Kasmoprav",
+   "role": "Senior Software Engineer \u2013 Flutter, Python & AWS",
+   "url": "https://in.indeed.com/viewjob?jk=9b4367b5217889c9",
+   "location": "KA, India",
+   "workplace": "hybrid",
+   "roleType": "flutter",
+   "fit": "B",
+   "exp": "6+ yrs",
+   "jd": "Hiring: Senior Software Engineer \u2013 Flutter, Python & AWS\n\n**Experience:** 6+ Years  \n**Location:** Bangalore | Hyderabad | Chennai | Coimbatore | Ahmedabad | Mumbai | Pune  \n**Work Mode:** Hybrid (2 Days Work From Office Mandatory)  \n**Notice Period:** Immediate Joiners Only  \n**Interview Process:** L1 Face-to-Face Interview (Mandatory)\n\nJob Summary\n\nWe are looking for an experienced Senior Software Engineer with strong hands-on expertise in Flutter, Dart, Python, FastAPI, and AWS. The ideal candidate should have experience in developing cross-platform mobile applications, building Python-based backend services, developing REST APIs, and integrating applications with AWS cloud services.\n\nThe candidate should be capable of working across both frontend mobile development and backend engineering.\n\nKey Responsibilities\n\n* Design, develop, and maintain cross-platform mobile applications using Flutter and Dart.\n* Develop backend services and REST APIs using Python and FastAPI.\n* Integrate mobile applications with backend services and AWS cloud infrastructure.\n* Work with AWS Boto3 SDK for cloud service integration and automation.\n* Implement and maintain CI/CD pipelines for application build, testing, and deployment.\n* Optimize application performance, scalability, security, and reliability.\n* Collaborate with cross-functional teams to deliver high-quality software solutions.\n* Troubleshoot technical issues and ensure smooth application deployment.\n\nMandatory Skills\n\n* Strong hands-on experience in Flutter and Dart.\n* Good programming knowledge of Python.\n* Experience in backend development using FastAPI.\n* Hands-on experience with AWS cloud services and application integration.\n* Practical experience with AWS Boto3 SDK.\n* Experience in REST API development and integration.\n* Knowledge of CI/CD pipelines and deployment processes.\n\nGood to Have Skills\n\n* AWS Lambda, S3, API Gateway, SQS, and CloudWatch.\n* Docker and containerization.\n* SQL/NoSQL databases.\n* Git and version control systems.\n* Cloud architecture and deployment knowledge.\n\nCandidate Requirements\n\n* Minimum 6+ years of relevant software development experience.\n* Strong hands-on development and problem-solving skills.\n* Must be an immediate joiner.\n* Must be comfortable working in a hybrid model with 2 days WFO.\n* Must be available for a face-to-face L1 interview.\n\n**Interested candidates can share their updated resumes along with their total experience, relevant experience in Flutter/Python/AWS, current location, notice period, and current CTC.**\n\nPay: \u20b9100,000.00 - \u20b9110,000.00 per month\n\nBenefits:\n\n* Work from home\n\nWork Location: Hybrid remote in Bangalore Corporation Building, Bengaluru, Karnataka",
+   "mustHave": [
+    "Flutter",
+    "Dart",
+    "REST",
+    "CI/CD",
+    "AWS"
+   ],
+   "goodToHave": [],
+   "source": "Auto: Indeed",
+   "applyType": "Indeed",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-18. Posted: 2026-12-18."
+  },
+  "li-2acbe4a8a7": {
+   "added": "2026-12-18",
+   "company": "The Brand Chimp",
+   "role": "Flutter Developer (0-1 Year Experience)",
+   "url": "https://www.linkedin.com/jobs/view/4502089323",
+   "location": "Hyderabad, Telangana, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
    "status": "shortlisted",
    "notes": "Found by the morning pipeline 2026-12-18. Posted: 2026-12-18."
   }
