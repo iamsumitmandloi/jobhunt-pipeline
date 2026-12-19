@@ -1,8 +1,8 @@
 {
  "date": "2026-12-19",
- "runs": 1,
- "raw_count": 8345,
- "new_count": 7,
+ "runs": 2,
+ "raw_count": 16790,
+ "new_count": 11,
  "jobs": {
   "in-966036b00e": {
    "added": "2026-12-19",
@@ -157,6 +157,98 @@
    "applyType": "HFJobs",
    "status": "shortlisted",
    "notes": "Found by the morning pipeline 2026-12-19. Posted: 2026-12-18."
+  },
+  "li-601555a1f8": {
+   "added": "2026-12-19",
+   "company": "Munim - Billing | Accounting | GST Software",
+   "role": "Flutter Developer",
+   "url": "https://www.linkedin.com/jobs/view/4502557605",
+   "location": "Surat, Gujarat, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-19. Posted: 2026-12-18."
+  },
+  "li-b31afd87cf": {
+   "added": "2026-12-19",
+   "company": "GeekyAnts",
+   "role": "Senior Software Engineer II (Flutter Developer)",
+   "url": "https://www.linkedin.com/jobs/view/4502986500",
+   "location": "Bengaluru, Karnataka, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "A",
+   "exp": "4+ yrs",
+   "jd": "G\n  \n  \nGeekyAnts India Pvt Ltd\n  \n  \nServices\n  \n  \n251 - 500\n  \n  \nEmployees\n  \n  \n4.5\n  \n  \nReviews\n  \n  \nBengaluru, Karnataka\n  \n  \nLocation\n  \n  \n**About Company**\nGeekyAnts is a design and development studio that specializes in building solutions for web and mobile that drive innovation and transform industries and lives. They hold expertise in state-of-the-art technologies like React, React Native, Flutter, Angular, Vue, NodeJS, Python, Svelte and more.\n  \n  \nGeekyAnts has worked with around 500+ clients all across the globe, delivering tailored solutions to a wide array of industries like Healthcare, Finance, Education, Banking, Gaming, Manufacturing, Real Estate and more. They are trusted tech partners of some of the world's top corporate giants and have helped small to mid-sized companies realize their vision and transform digitally. They are also the registered service suppliers for Google LLC since 2017.\n  \n  \nThey provide services ranging from Web & Mobile Development, UI/UX design, Business Analysis, Product Management, DevOps, QA, API Development, Delivery & Support and more.\n  \n  \nIn addition to that, GeekyAnts is the brains behind React Native's most famous UI library; NativeBase (15000+ GitHub Stars), BuilderX, Vue Native, Flutter Starter, apibeats and hold numerous other Open Source contributions to their name. GeekyAnts has offices in India (Bangalore) and the UK (London)\n  \n  \nSenior Software Engineer II (Flutter Developer)\n  \n  \nPosted 12 hours ago\n  \n  \nNot Disclosed\n  \n  \nSalary\n  \n  \n4+ years\n  \n  \n**Experience**\nBengaluru, Karnataka\n  \n  \nLocation\n  \n  \n**Job Description**\nWe are looking for a\n**Senior Software Engineer II (Flutter Developer)**\nwith 4+ years of hands-on experience building and delivering production-grade Flutter applications for iOS and Android. The ideal candidate should have at least 2+ years of experience in a senior developer role, with strong technical expertise in Flutter, Dart, native integrations, and mobile application performance. The candidate will take ownership of complex features, drive technical design decisions, mentor engineers, and ensure the successful delivery and support of scalable mobile applications.\n  \n  \n****Responsibilities:****\n\n* Lead the technical design and end-to-end delivery of complex mobile features, from requirement analysis to release and production support.\n* Build accessible, scalable, maintainable interfaces and reusable Flutter widgets compatible with both iOS and Android.\n* Integrate APIs and native platform capabilities while effectively handling loading, failure, and recovery scenarios.\n* Collaborate with product managers, designers, and backend engineers to identify technical trade-offs and ensure smooth project delivery.\n* Use profiling tools and production insights to identify and resolve performance, memory, and application stability issues.\n* Write, maintain, and review tests for critical application flows to ensure quality and reliability.\n* Collaborate with engineering teams on application releases and deployments to the Apple App Store and Google Play Store.\n* Integrate and troubleshoot native iOS and Android functionalities using Flutter platform channels and plugins.\n* Implement and troubleshoot deep linking and push notifications across iOS and Android platforms.\n* Mentor junior engineers through technical guidance, code reviews, and collaborative problem-solving.\n* Participate in design and code reviews while promoting clean, maintainable, and high-quality engineering practices.\n\n****Must-Have Skills:****\n\n* 4+ years of hands-on experience developing production-grade applications using Flutter and Dart, including at least 2+ years in a senior developer role.\n* Strong understanding of Flutter and Dart fundamentals, including widget lifecycle, widget composition, and asynchronous programming.\n* Proven experience developing and publishing mobile applications on both the Apple App Store and Google Play Store.\n* Strong knowledge of native iOS and Android integrations, including platform channels, plugins, and troubleshooting platform-specific issues.\n* Understanding of Flutter build tooling, build configurations, and flavors.\n* Strong understanding of mobile application performance optimization, including Flutter DevTools, rendering, memory management, and performance bottleneck identification.\n* Hands-on understanding of iOS and Android build processes, including Xcode, Gradle, build configurations, application signing, and troubleshooting build failures.\n* Experience with state management solutions such as BLoC or Riverpod.\n* Experience in mobile application testing, debugging, and resolving technical issues.\n* Hands-on experience implementing and troubleshooting deep linking and push notifications across iOS and Android, including platform-specific configurations and application lifecycle scenarios.\n* Strong problem-solving skills with the ability to independently own and deliver complex mobile features.\n* Bachelor's degree in Computer Science, Software Engineering, or a related field.\n* Willingness to travel to and work from client locations within Bengaluru as required.\n\n****Bonus Skills:****\n\n* Experience with Flutter animation libraries and design system libraries.\n* Exposure to mobile CI/CD pipelines, crash monitoring, and application performance monitoring tools.\n* Experience working with Flutter Web.\n* Experience working with monorepo architecture and modular application development.\n\n****Who You Are:****\n\n* A proactive engineer who takes ownership of complex features and drives them to successful completion.\n* A hands-on technical contributor who can make sound architectural and implementation decisions.\n* A collaborative team player who works effectively with product, design, and backend teams.\n* A strong mentor who supports engineering excellence through code reviews and technical guidance.\n* Committed to building accessible, reliable, scalable, and high-performance mobile applications.\n* Comfortable identifying technical challenges and resolving them independently in a fast-paced environment.\n\n****Experience:****\n4+ years (Flutter & Dart, including 2+ years in a senior developer role)\n  \n  \n**Location:**\nBengaluru (On-site; client-site travel within Bengaluru as required)\n  \n  \n**Employment Type:**\nFull-time\n  \n  \n**Educational Qualifications**\nB.E / B.Tech in Computer Science and Information Technology\n  \n  \nRounds description\n  \n  \nFace-to-face interview.\n  \n  \nFinal technical and managerial evaluation.\n  \n  \nSalary negotiation, notice period, and final selection discussion.",
+   "mustHave": [
+    "Flutter",
+    "Dart",
+    "Bloc",
+    "Riverpod",
+    "React Native",
+    "Platform channels",
+    "App Store",
+    "Play Store",
+    "Push notifications"
+   ],
+   "goodToHave": [
+    "CI/CD"
+   ],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-19. Posted: 2026-12-18."
+  },
+  "li-c3940ccbb2": {
+   "added": "2026-12-19",
+   "company": "VySystems",
+   "role": "Mean Stack AI & Mobile Development (8+ yrs only)",
+   "url": "https://www.linkedin.com/jobs/view/4503994080",
+   "location": "Bengaluru, Karnataka, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "Job Description\n\nWe are looking for a skilled MEAN Stack Developer / Junior Architect with strong experience in full-stack application development, AI integration, and mobile application development.\n\nThe ideal candidate should have hands-on expertise in MongoDB, Express.js, Angular, and Node.js, along with experience integrating AI capabilities into web and mobile applications. The candidate should be capable of contributing to application architecture, technical design, development, and implementation.\n\nMandatory Skills\n\n* Strong experience in MEAN Stack: MongoDB, Express.js, Angular, Node.js.\n* JavaScript and TypeScript.\n* MongoDB database design and management.\n* AI / Generative AI integration.\n* Mobile application development \u2013 React Native / Ionic / Flutter.\n* Application architecture and system design.\n\nGood to Have\n\n* Experience with OpenAI / Azure OpenAI APIs.\n* LLM, RAG, AI agents, and chatbot integration.\n* AWS / Azure cloud platforms.\n* Microservices architecture.\n* CI/CD and Git.",
+   "mustHave": [
+    "Flutter",
+    "React Native",
+    "TypeScript",
+    "Node.js"
+   ],
+   "goodToHave": [
+    "CI/CD",
+    "AWS"
+   ],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-19. Posted: 2026-12-18."
+  },
+  "nk-c0d295e675": {
+   "added": "2026-12-19",
+   "company": "Clover Infotech",
+   "role": "Flutter Developer",
+   "url": "https://www.naukri.com/job-listings-flutter-developer-clover-infotech-bengaluru-5-to-10-years-191226012226",
+   "location": "Bengaluru, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Naukri",
+   "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-19. Posted: 2026-12-19."
   }
  }
 }
