@@ -1,86 +1,39 @@
 {
- "date": "2026-12-20",
- "runs": 2,
- "raw_count": 12197,
+ "date": "2026-12-21",
+ "runs": 1,
+ "raw_count": 7703,
  "new_count": 4,
  "jobs": {
-  "in-2efc4e98a2": {
-   "added": "2026-12-20",
-   "company": "CHANGE Networks Pvt. Ltd.",
-   "role": "Senior Flutter Developer",
-   "url": "https://in.indeed.com/viewjob?jk=79c5e07835b373e0",
-   "location": "MH, India",
+  "in-948751b344": {
+   "added": "2026-12-21",
+   "company": "Elixr Labs",
+   "role": "Senior Mobile Release Engineer (iOS & Android)",
+   "url": "https://recruitment.theelixrlabs.com/jobs/Careers/72954000009472638/Senior-Mobile-Release-Engineer-iOS-Android-?source=CareerSite",
+   "location": "KL, India",
    "workplace": "onsite",
-   "roleType": "flutter",
-   "fit": "B",
-   "exp": "3+ yrs",
-   "jd": "**Job Description:**\n\nAt COMMANDO, you\u2019ll craft the future of mobile experiences by building high-performance, visually stunning cross-platform apps with Flutter. This role requires technical expertise, creativity, and a passion for seamless user experiences. You\u2019ll design, develop, and optimize intuitive UI/UX, integrate robust backend solutions, and deliver impactful, real-world applications.\n\n**Key Roles:**\n\n* Develop and deploy cross-platform Flutter apps for iOS and Android.\n* Translate wireframes into pixel-perfect, responsive UIs.\n* Integrate APIs, third-party libraries, and backend services.\n* Write reliable, clean, maintainable, and testable code.\n* Collaborate with backend teams to integrate secure solutions.\n\n**Ideal Candidate:**\n\n* Minimum 3 years of experience as Flutter Developer.\n* Strong proficiency in Flutter, Dart, and building production-grade mobile apps.\n* Experience with API integration, JSON parsing, and state management.\n* Knowledge of UI/UX principles and responsive design for various screen sizes.\n* Familiarity with Git, app deployment processes, and debugging/testing best practices.\n\n**Primary Skills:**\n\n* Flutter Framework\n* Dart Programming Language\n* UI/UX Design\n* State Management\n* API Integration\n\n**Secondary Skills:**\n\n* Version Control\n* Performance Optimization\n* Analytical Problem-Solving\n\nInterested candidates can send their updated resume on +91-7506311669\n\nPay: \u20b9500,000.00 - \u20b9800,000.00 per year\n\nAbility to commute/relocate:\n\n* Mahape, Maharashtra: Reliably commute or planning to relocate before starting work (Required)\n\nExperience:\n\n* Flutter: 3 years (Required)\n* Dart: 3 years (Preferred)\n* JSON: 3 years (Preferred)\n\nWillingness to travel:\n\n* 100% (Required)\n\nWork Location: In person",
-   "mustHave": [
-    "Flutter",
-    "Dart"
-   ],
-   "goodToHave": [],
-   "source": "Auto: Indeed",
-   "applyType": "Indeed",
-   "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-20. Posted: 2026-12-19."
-  },
-  "li-9a20f802c0": {
-   "added": "2026-12-20",
-   "company": "GE HealthCare",
-   "role": "Sr. Software Engineer - Mobile App Development",
-   "url": "https://www.linkedin.com/jobs/view/4480114980",
-   "location": "Bengaluru, Karnataka, India",
-   "workplace": "onsite",
-   "roleType": "mobile",
-   "fit": "B",
-   "exp": "7+ yrs",
-   "jd": "**Job Description Summary**\nThe Patient Care Solutions Mobile Center of Excellence (Mobile CoE) is focused on building secure, scalable and high-quality mobile solutions while establishing reusable capabilities, engineering patterns and development practices that can be adopted across multiple products.\n  \n  \nThe Senior Software Engineer is a strong hands-on technical contributor responsible for the design, development, testing and delivery of mobile application features and shared mobile capabilities. The role works closely with Tech Leads, Architects, Product Owners, UX, Security, DevOps and engineering teams to deliver solutions aligned with Mobile CoE architecture and engineering standards.\n  \n  \nThe individual should have strong mobile engineering fundamentals and demonstrate expertise in mobile architecture, performance, security, observability, automation, CI/CD, AWS cloud-integrated development and AI-assisted software engineering.\n  \n  \n**Job Description**\n**Essential Responsibilities**\n\n* Design, develop, test and deliver high-quality mobile application features, reusable components and shared capabilities.\n* Collaborate with Product Owners, Architects, Tech Leads and UX teams to understand requirements, assess technical feasibility and translate requirements into implementable solutions.\n* Participate actively in technical discussions, design reviews and architecture decisions, bringing a strong mobile engineering perspective.\n* Apply established Mobile CoE architecture patterns, coding standards and engineering practices, while contributing improvements based on implementation experience.\n* Build reusable mobile components, libraries and common capabilities that can be adopted across applications where appropriate.\n* Maintain high code quality through clean design, code reviews, unit testing, automated quality checks and secure coding practices.\n* Understand the end-to-end application architecture, APIs, AWS services and integrations while developing deep expertise in assigned components.\n* Analyze and improve mobile application performance, reliability, security and user experience using appropriate profiling, diagnostics and engineering practices.\n* Implement appropriate mobile security practices including authentication, authorization, secure storage, session/token management and protection of sensitive data.\n* Build appropriate logging, telemetry, crash reporting and observability into mobile applications to support troubleshooting and operational monitoring.\n* Contribute to automated build, test, CI/CD and release processes and continuously improve engineering efficiency.\n* Troubleshoot complex technical issues, participate in root-cause analysis and implement sustainable corrective solutions.\n* Adopt an AI-first engineering mindset, using AI-assisted tools throughout the SDLC for code generation, refactoring, debugging, test generation, code understanding, technical documentation and developer productivity.\n* Identify opportunities to use AI to automate repetitive engineering activities, accelerate development and improve software quality, while ensuring appropriate human review and validation.\n* Apply responsible AI-assisted development practices, ensuring generated code and recommendations are reviewed for correctness, security, maintainability and compliance.\n* Share technical knowledge, reusable solutions, AI-enabled engineering practices and implementation learnings across the Mobile CoE.\n\n**Desired Technical Skills / Experience**\n\n* Strong hands-on software engineering experience, preferably 7+ years, with significant experience in mobile application development.\n* Strong experience with one or more modern mobile technologies such as Flutter, React Native, iOS/Swift or Android/Kotlin.\n* Strong understanding of mobile application architecture, design patterns, state management, navigation, application lifecycle and API integration.\n* Experience building reusable mobile components, SDKs, libraries or shared capabilities across applications.\n* Strong knowledge of mobile application performance optimization including startup, responsiveness, memory/resource utilization and network performance.\n* Good understanding of UX principles, accessibility and mobile design systems.\n* Strong understanding of authentication, authorization, secure storage, encryption, session/token management and secure mobile development practices.\n* Experience integrating mobile applications with REST APIs and AWS-hosted backend services.\n* Experience with automated testing including unit, integration and mobile UI automation.\n* Experience with mobile build automation and CI/CD pipelines.\n* Experience with logging, telemetry, crash reporting, diagnostics and application performance monitoring.\n* Working knowledge of AWS and cloud-integrated mobile architectures, with an understanding of reliability, performance, security and cost-conscious engineering.\n* Experience with static code analysis, security scanning and vulnerability remediation.\n* Strong understanding of Agile/SAFe software development practices.\n* Strong practical experience using AI coding assistants and AI-enabled engineering tools for coding, refactoring, debugging, test generation, documentation and code review support.\n* Ability to critically evaluate AI-generated solutions rather than accepting generated code by default, with appropriate attention to security, quality, maintainability and accuracy.\n* Ability to identify opportunities where AI can improve developer productivity, engineering automation and software quality.\n* Exposure to building or integrating AI-enabled application capabilities is an advantage.\n* Experience developing healthcare, regulated or security-sensitive applications is preferred.\n\n**Mobile CoE Mindset**\n\n* Think beyond a single application and identify opportunities for reuse and standardization across mobile products.\n* Prefer common patterns and shared capabilities over application-specific solutions where appropriate.\n* Contribute implementation learnings back into Mobile CoE standards, reference patterns and engineering practices.\n* Help improve developer productivity through automation, AI-assisted engineering, tooling and common development practices.\n* Collaborate across product teams to encourage consistent approaches to architecture, security, quality, performance and observability.\n* Experiment with emerging mobile and AI engineering technologies, evaluate their practical value and help bring useful practices into the CoE.\n* Share reusable approaches and engineering learnings so that improvements made for one product can benefit other mobile teams.\n\n**Preferred Professional Training And Certifications**\n\n* Professional training or certifications related to iOS, Android, Flutter, React Native or other relevant mobile technologies.\n* AWS cloud fundamentals or developer certification.\n* Training or certification related to AI-assisted software development, application security, DevOps, Agile or software architecture is an advantage.\n\n**Desired Professional Characteristics**\n\n* Strong ownership mindset with the ability to independently deliver complex technical assignments.\n* Strong analytical, debugging and problem-solving skills.\n* Collaborative approach and ability to work effectively across Product, Architecture, UX, Security, QA and DevOps teams.\n* Proactive in identifying technical problems and proposing practical solutions.\n* Willingness to share knowledge and support other engineers through technical discussions and code reviews.\n* Curious and experimental mindset toward AI and emerging engineering technologies, balanced with sound engineering judgment.\n* Continuous learning mindset with interest in advancing mobile, AWS and AI-enabled software engineering practices.\n* undefined\n\n**Inclusion and Diversity**\nGE HealthCare is an Equal Opportunity Employer where inclusion matters. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or expression, age, disability, protected veteran status or other characteristics protected by law.\n  \n  \nWe expect all employees to live and breathe our behaviors: to act with humility and build trust; lead with transparency; deliver with focus; and drive ownership, always with unyielding integrity.\n  \n  \nOur\n**total rewards**\nare designed to unlock your ambition by giving you the boost and flexibility you need to turn your ideas into world-changing realities. Our salary and benefits are everything you'd expect from an organization with global strength and scale, and you'll be surrounded by career opportunities in a culture that fosters care, collaboration and support.\n  \n  \n******Additional Information******\n**Relocation Assistance Provided:**\nNo",
-   "mustHave": [
-    "Flutter",
-    "Kotlin",
-    "Swift",
-    "React Native",
-    "REST",
-    "CI/CD",
-    "Unit testing",
-    "AWS"
-   ],
-   "goodToHave": [],
-   "source": "Auto: Linkedin",
-   "applyType": "Linkedin",
-   "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-20. Posted: 2026-12-19."
-  },
-  "li-20c857b906": {
-   "added": "2026-12-20",
-   "company": "India's Future Investors - Money Entertainment Reality Show",
-   "role": "Mobile Application Developer",
-   "url": "https://www.linkedin.com/jobs/view/4503388092",
-   "location": "India",
-   "workplace": "remote",
    "roleType": "flutter",
    "fit": "B",
    "exp": "",
-   "jd": "**Company Description**\nIndia\u2019s Future Investors (IFI) is India\u2019s Money Entertainment Reality Show that combines money intelligence, human behavior, competition, and entertainment. Through immersive challenges and real-world money scenarios, IFI explores how people think, prioritize, and make decisions under time pressure. The show focuses on how MONEY, TIME, and PRESSURE reveal CHARACTER, creating a high-energy environment for participants and viewers. IFI invites people across India not only to watch, but to step into the game, compete, and prove their understanding of money. The journey centers on discovering \u201cIndia\u2019s Money Rockstar\u201d and engaging audiences through participation, competition, and storytelling.\n  \n**Role Description**\nThis is a full-time remote role for a Mobile Application Developer supporting the digital experience of India\u2019s Future Investors. The Mobile Application Developer will design, develop, test, and maintain mobile applications that engage users with show content, interactive challenges, and real-time features. Daily responsibilities include collaborating with product, design, and content teams to translate requirements into scalable app features, implementing clean and efficient code, and integrating APIs and third-party services. The role also involves optimizing performance across devices, troubleshooting issues, and ensuring a secure, smooth user experience. The developer will participate in code reviews, contribute to technical documentation, and continuously improve the app based on user feedback and analytics.\n  \n**Qualifications**\n  \n\n* Candidates should possess strong skills in Mobile Application Development and Application Development, with experience delivering production-ready apps.\n* Candidates should possess skills in Mobile Applications and Object-Oriented Programming (OOP), including designing modular, maintainable codebases.\n* Candidates should possess skills in iOS Development, including proficiency with Swift/Objective-C, Xcode, and Apple\u2019s design guidelines.\n* Experience with RESTful APIs, JSON, and integrating backend services into mobile applications.\n* Knowledge of mobile UI/UX best practices and responsive design across multiple devices and screen sizes.\n* Familiarity with version control systems (e.g., Git) and collaborative development workflows.\n* Ability to work independently in a remote environment, manage priorities, and meet deadlines in a fast-paced, entertainment-focused setting.\n* Bachelor\u2019s degree in Computer Science, Engineering, or a related field, or equivalent practical experience.\n* Experience with Android development, cross-platform frameworks (e.g., React Native, Flutter), or mobile analytics tools is a plus.",
+   "jd": "**Job Information**\n-------------------\n\n* Industry Technology\n* Date Opened 12/09/2026\n* Job Type Full time\n* City Trivandrum\n* State/Province Kerala\n* Country India\n* Zip/Postal Code 695582\n\n**About Us**\n------------\n\nElixr Labs is where technology meets healthcare. We thrive by creating solutions to improve the efficiency of health care professionals primarily and installations. Our mobility solutions give a blanket coverage over all functions in the health care vertical from research to surgery. Our team consists of engineers who are experienced in this niche vertical that requires unique set of skills that cater to creating solutions for the health care vertical.\n\n**Job Description**\n-------------------\n\n**Role overview**\n\nWe\u2019re looking for a hands-on engineer who can independently take iOS and Android app updates from a release request through delivery to customers. The role combines mobile app signing, production distribution, and build automation. The engineer will also troubleshoot release issues and keep development, QA, and customer-facing teams informed.\n\n**Key responsibilities**\n\n* Own production releases for iOS and Android, including preparing builds, signing apps, coordinating approvals, and confirming delivery.\n\n* Manage iOS distribution certificates, provisioning profiles, and entitlements, as well as Android signing keys and release bundles.\n\n* Submit and manage releases through App Store Connect and Google Play Console. Support customer-specific builds and private or enterprise distribution where required.\n\n* Maintain automated build and release workflows. Diagnose failed builds, signing issues, and store submission problems, and see them through resolution.\n\n* Coordinate release dates, hotfixes, and rollout updates with stakeholders. Document release procedures and train a backup engineer.\n\n### **Requirements**\n\n**Required experience**\n\n* Hands-on experience delivering both iOS and Android apps to production customers, with personal responsibility for signing and final submission or distribution.\n\n* Practical knowledge of Xcode, App Store Connect, Android App Bundles, and Google Play Console.\n\n* Experience automating mobile builds and releases using tools such as Fastlane, GitHub Actions, Jenkins, GitLab CI, Bitrise, or equivalent.\n\n* Ability to explain a release problem the candidate personally resolved and how they verified that customers received the correct build.\n\n**Preferred experience**\n\nFlutter applications, customer-branded apps, enterprise or private distribution, staged rollouts, and scripting with Bash, Python, or Ruby.\n\nBack to Job List\n\nI'm interested",
    "mustHave": [
-    "Flutter",
-    "Swift",
-    "Objective-C",
-    "React Native"
+    "Fastlane",
+    "GitHub Actions",
+    "App Store"
    ],
-   "goodToHave": [],
-   "source": "Auto: Linkedin",
-   "applyType": "Linkedin",
+   "goodToHave": [
+    "Flutter"
+   ],
+   "source": "Auto: Indeed",
+   "applyType": "Indeed",
    "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-20. Posted: 2026-12-19."
+   "notes": "Found by the morning pipeline 2026-12-21. Posted: 2026-12-20."
   },
-  "nk-9646e62a9d": {
-   "added": "2026-12-20",
-   "company": "Infossel Soft Solutions",
-   "role": "Software Developer (PHP / Flutter - Forward Deployed Engineer)",
-   "url": "https://www.naukri.com/job-listings-software-developer-php-flutter-forward-deployed-engineer-infossel-soft-solutions-coimbatore-1-to-4-years-191226014030",
-   "location": "Coimbatore(Gandhipuram), India",
+  "li-1304fa67d9": {
+   "added": "2026-12-21",
+   "company": "HiroJet",
+   "role": "Flutter Developer",
+   "url": "https://www.linkedin.com/jobs/view/4503605917",
+   "location": "Mumbai, Maharashtra, India",
    "workplace": "onsite",
    "roleType": "flutter",
    "fit": "C",
@@ -88,10 +41,68 @@
    "jd": "",
    "mustHave": [],
    "goodToHave": [],
-   "source": "Auto: Naukri",
-   "applyType": "Naukri",
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
    "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-20. Posted: 2026-12-19."
+   "notes": "Found by the morning pipeline 2026-12-21. Posted: 2026-12-20."
+  },
+  "hf-5899c99ff7": {
+   "added": "2026-12-21",
+   "company": "Deloitte Shared Services India LLP",
+   "role": "T&T_Customer_M&C - Senior Consultant | Flutter & Vue.js | Bengaluru",
+   "url": "https://southasiacareers.deloitte.com/job/Bengaluru-T&T_Customer_M&C-Senior-Consultant-Flutter-&-Vue_js-Bengaluru/61155144/",
+   "location": "Bengaluru, IN",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "B",
+   "exp": "",
+   "jd": "T&T_Customer_M&C - Senior Consultant | Flutter & Vue.js | Bengaluru \u2022 Job requisition ID : 116282 \u2022 Location : Bengaluru \u2022 Entity : Deloitte India LLP The team: Customer has to do much more than keep the wheels turning; it is the engine that drives functional excellence and the enabler of innovation and long-term growth. Learn more about: Customer Key Responsibilities: We are looking for a skilled Full-Stack Mobile & Web Engineer with strong hands-on experience in Flutter, Dart, Vue.js, and TypeScript to design, develop, integrate, and maintain scalable mobile and web applications. The ideal candidate should have strong expertise in Flutter mobile application development along with Vue.js and TypeScript-based web application development. The candidate should have a strong understanding of application architecture, reusable components, API integration, security, performance optimization, testing, and CI/CD. Design, develop, and maintain mobile applications using Flutter and Dart. Design and develop responsive web applications using Vue.js and TypeScript. Build reusable UI components and shared application modules. Develop scalable frontend architecture for both mobile and web platforms. Integrate applications with REST APIs and backend services. Implement authentication, authorization, secure session/token management, and API security. Develop reusable services, state-management modules, utilities, and common components. Analyze and troubleshoot issues across Flutter, Vue.js, TypeScript, APIs, and backend integrations. Optimize application performance, startup time, rendering, network usage, and memory consumption. Implement unit, widget/component, integration, and end-to-end tests. Participate in architecture discussions, technical design, code reviews, and estimation. Collaborate with backend, QA, DevOps, security, product, and architecture teams. \u00b7Contribute to coding standards, development guidelines, technical documentation, and engineering best practices. Preferred / Good to Have: Experience in Banking, FinTech, Payments, UPI, or digital financial services. Experience developing applications across Flutter + Vue.js + TypeScript in the same product ecosystem. Experience building reusable frontend design systems/component libraries. Experience with micro-frontends is an advantage. Experience with WebSockets. Experience with PWA development. Experience with Firebase, analytics, crash reporting, or application monitoring. Experience with Docker and containerized web deployments. Experience with accessibility standards such as WCAG. Experience working in Agile/Scrum environments. The candidate should be a hands-on engineer capable of working across mobile and web layers, rather than being limited to Flutter UI development. The candidate should be able to independently take a feature from UI \u2192 state management \u2192 business logic \u2192 API integration \u2192 security \u2192 testing \u2192 build/release across Flutter and Vue.js/TypeScript. Strong emphasis will be placed on hands-on coding ability, architecture, TypeScript fundamentals, Vue.js internals, Flutter expertise, API integration, security, performance, debugging, and problem-solving skills. Desired Qualifications: Base location: Bengaluru Education: Professional Qualification - B.E./B.Tech/MCA/MBA/MS This profile involves occasional travelling to client locations. Hybrid is our default way of working. Each domain has customized the hybrid approach to their unique needs.",
+   "mustHave": [
+    "Flutter",
+    "Dart",
+    "REST",
+    "CI/CD",
+    "TypeScript"
+   ],
+   "goodToHave": [
+    "Firebase",
+    "Payments"
+   ],
+   "source": "Auto: HFJobs",
+   "applyType": "HFJobs",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-21. Posted: 2026-12-20."
+  },
+  "hf-265c20eef7": {
+   "added": "2026-12-21",
+   "company": "Talent Hackers",
+   "role": "IOS Developer (Nigeria)",
+   "url": "https://talenthackers.applytojob.com/apply/jobs/details/HImKD7Uznx",
+   "location": "Remote",
+   "workplace": "remote",
+   "roleType": "ios",
+   "fit": "C",
+   "exp": "3+ yrs",
+   "jd": "About The Role:\nOur client is an evidence-first AI platform for disaster restoration and insurance claims. They capture field evidence (photos, video, moisture logs, LiDAR scans, voice notes) via a mobile-first guided inspection app, build a graph-backed digital twin of the property loss, and use agentic AI to generate carrier-ready claim packets with full audit trails. The iOS app is the primary entry point for all field data and the most critical user-facing surface of the entire platform.\nThis is NOT a generic consumer app. This is a professional field-operations tool used by contractors on active job sites: water-damaged basements, fire-loss walkthroughs, mold remediation inspections. The mobile experience must work flawlessly in hostile conditions (poor lighting, no connectivity, one-handed operation, wet/dusty environments) and produce structured, auditable evidence that feeds directly into an AI pipeline.\nCore Responsibilities:\niOS Development & UI/UX (Primary)\nDesign, build, and maintain the iOS application in Swift (SwiftUI primary, UIKit where needed) as the primary field-capture interface for restoration contractors\nOwn the end-to-end mobile UI/UX: guided inspection workflows, structured photo/video capture with metadata tagging (GPS, timestamp, room/area labels), moisture reading input, voice-to-text notes, and document scanning\nImplement offline-first architecture using Core Data or SwiftData for local persistence, with reliable background sync and conflict resolution when connectivity is restored\nDesign for field conditions: one-handed operation, large touch targets, high-contrast interfaces for poor lighting, gloved-hand input tolerance, and rapid capture workflows that minimize taps per evidence item\nBuild real-time camera integration with custom capture flows (guided photo angles, overlay templates for consistent documentation, multi-shot sequences per room/area)\nImplement push notifications, background processing, and local scheduling for inspection reminders, sync status, and evidence completeness alerts\nCloud & AI Integration (Critical)\nIntegrate the iOS app with our backend services via RESTful and GraphQL APIs (Node.js/TypeScript backend)\nConnect mobile evidence capture to the NVIDIA NIM inference pipeline: upload photos/video that trigger AI classification, damage detection, and scope generation on the backend\nIntegrate NVIDIA VSSS (Video Search and Summarization) outputs into the mobile review experience, allowing field techs to verify AI-generated scope items against video evidence\nConsume and display outputs from the agentic AI pipeline: scope suggestions, confidence scores, evidence gap alerts, and citation-linked packet previews\nIntegrate with cloud storage (Nebius/S3/MinIO) for evidence upload with progress tracking, resumable uploads, and metadata preservation\nImplement secure authentication (OAuth2/JWT), role-based access control per project and tenant, and PII-safe data handling throughout the mobile layer\nCollaboration & Product\nWork directly with the CTO and founding engineering team to translate product requirements into polished mobile experiences\nCollaborate with design (if/when hired) to maintain and evolve the design system; in the interim, own UI/UX decisions informed by Apple Human Interface Guidelines and field-user research\nParticipate in weekly design-partner feedback sessions to understand how restoration contractors actually use the app on job sites and iterate accordingly\nWrite clean, tested, well-documented Swift code; participate in code reviews and architectural discussions\nManage App Store submission, TestFlight distribution for pilot partners, and release management\nMust-Have Requirements:\niOS / Swift\n3+ years of production iOS development in Swift with published App Store applications\nExperience with LiDAR scanning (ARKit, Polycam SDK), 3D measurement capture, or AR overlay features on iOS\nStrong proficiency in Swift UI (primary) and UI Kit; ability to build custom UI components and complex navigation flows\nHands-on experience with iOS camera APIs (AV Foundation), GPS/Core Location, local storage (Core Data or Swift Data), and background processing\nProven offline-first mobile architecture: local persistence, background sync, conflict resolution, and reliable data upload on reconnection\nDeep understanding of iOS UI/UX principles, Apple Human Interface Guidelines, and accessibility standards\nExperience with App Store submission, TestFlight distribution, certificate management, and release processes\nAPI & Cloud Integration\nExperience integrating iOS apps with RESTful APIs and managing asynchronous network calls (URLSession, Combine, or async/await)\nFamiliarity with cloud storage integration (AWS S3 or equivalent) for large file uploads (photos, video) with progress tracking and resumable transfers\nExperience implementing secure authentication flows (OAuth2, JWT) and role-based access control on mobile\nComfortable consuming and displaying AI/ML model outputs in a mobile interface (confidence scores, classification results, suggested actions)\nWorking Style\nExperience working in a fast-paced startup environment, ideally as a founding or early-stage engineer\nStrong written and verbal English communication skills for daily async collaboration (WhatsApp, GitHub, Loom)\nAbility to work EST-aligned hours for overlap with US-based leadership team\nProficiency with Git, pull request workflows, and CI/CD pipelines (GitHub Actions, Fastlane)\nAgile/Scrum methodology experience; comfort with weekly sprint cycles and rapid iteration\nHigh autonomy: you set priorities, unblock yourself, propose solutions, and communicate proactively when stuck\nNice-to-Have:\nNVIDIA & AI Stack\nExperience integrating NVIDIA NIM (NVIDIA Inference Microservices) or NeMo Retriever outputs into mobile applications\nFamiliarity with consuming LLM/RAG pipeline outputs in a mobile context (structured JSON responses, streaming results, confidence thresholds)\nExperience with on-device ML (Core ML, Vision framework) for real-time photo classification, damage detection, or OCR\nGraph & Data\nExposure to Neo4j or property graph concepts (understanding how entities, relationships, and provenance flow through the app)\nExperience with PostgreSQL/ pgvector or vector search concepts as they surface in mobile search/recommendation features\nDomain & Platform\nExperience building technology for insurance, construction, restoration, or regulated field-operations industries\nAndroid development skills (Kotlin/Jetpack Compose) for future cross-platform expansion\nExperience with Flutter or React Native as a complement to native iOS (for rapid prototyping or shared logic layers)",
+   "mustHave": [
+    "Flutter",
+    "Kotlin",
+    "Swift",
+    "SwiftUI",
+    "Jetpack Compose",
+    "React Native",
+    "GraphQL",
+    "CI/CD",
+    "Fastlane",
+    "GitHub Actions",
+    "App Store",
+    "Push notifications"
+   ],
+   "goodToHave": [],
+   "source": "Auto: HFJobs",
+   "applyType": "HFJobs",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-21. Posted: 2026-12-20."
   }
  }
 }
