@@ -1,8 +1,8 @@
 {
  "date": "2026-12-22",
- "runs": 1,
- "raw_count": 7724,
- "new_count": 13,
+ "runs": 2,
+ "raw_count": 15560,
+ "new_count": 17,
  "jobs": {
   "lv-74713cb4ba": {
    "added": "2026-12-22",
@@ -309,6 +309,102 @@
    "goodToHave": [],
    "source": "Auto: Naukri",
    "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-22. Posted: 2026-12-21."
+  },
+  "in-c5578ec49c": {
+   "added": "2026-12-22",
+   "company": "Welocity",
+   "role": "Senior Flutter Developer",
+   "url": "https://jobs.welocity.ai/310521",
+   "location": "MH, India",
+   "workplace": "hybrid",
+   "roleType": "flutter",
+   "fit": "B",
+   "exp": "6-9 yrs",
+   "jd": "### **Overview**\n\nThis role is for a Senior Flutter Developer within a consulting environment, responsible for designing and delivering high-quality cross-platform mobile solutions for enterprise clients. The position requires strong hands-on expertise across Flutter, Python, FastAPI, and AWS to build scalable, secure, and maintainable applications. The developer will contribute to both mobile front-end delivery and backend service development, supporting end-to-end product engineering across the solution stack. This role operates in a hybrid delivery model and involves close collaboration with distributed engineering, QA, DevOps, and client-facing stakeholders. The ideal candidate will be a practical problem solver who can move quickly from technical design to implementation and production support in a fast-paced consulting setting.\n\n### **Key Responsibilities**\n\n* Design, develop, and maintain cross-platform mobile applications using Flutter and Dart for enterprise use cases.\n* Build, enhance, and support backend services and RESTful APIs using Python and FastAPI.\n* Integrate AWS services into applications using Boto3 and other AWS-native capabilities to support scalable cloud solutions.\n* Implement and maintain application workflows with AWS services such as Lambda, S3, API Gateway, SQS, and CloudWatch where applicable.\n* Work with CI/CD pipelines to automate builds, testing, release packaging, and deployment across environments.\n* Collaborate with frontend, backend, QA, DevOps, and product stakeholders to deliver high-quality technical solutions.\n* Troubleshoot defects, debug application issues, and optimize performance across mobile and backend components.\n* Participate in code reviews, technical discussions, solution design sessions, and adherence to coding standards and SDLC practices.\n\n### **Requirements**\n\n* 6-9 years of overall software development experience, with strong hands-on delivery in mobile and backend engineering.\n* Proven expertise in Flutter and Dart for building responsive, production-grade cross-platform mobile applications.\n* Strong programming experience in Python with practical exposure to backend application development.\n* Hands-on experience designing and maintaining RESTful APIs using FastAPI.\n* Demonstrated experience working with AWS services and integrating cloud capabilities into application architectures.\n* Practical experience using Boto3 to interact with AWS services from Python-based applications.\n* Familiarity with CI/CD pipelines, automated testing, deployment workflows, Git, and modern software delivery practices.\n\n### **Education**\n\nBachelor's degree in Computer Science, Information Technology, Electronics, or a closely related discipline.",
+   "mustHave": [
+    "Flutter",
+    "Dart",
+    "CI/CD",
+    "AWS"
+   ],
+   "goodToHave": [],
+   "source": "Auto: Indeed",
+   "applyType": "Indeed",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-22. Posted: 2026-12-21."
+  },
+  "li-568200b03c": {
+   "added": "2026-12-22",
+   "company": "SolarSys Innovations Private Ltd",
+   "role": "Mobile Application Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504084182",
+   "location": "Trivandrum, Kerala, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "**Company Description**\nSolarSys Innovations Private Ltd is a software company focused on helping organizations become fully digital enterprises. The company works closely with clients to differentiate them from competitors and enable stronger engagement with customers, partners, and employees. SolarSys recognizes that each customer\u2019s technology landscape is unique and tailors its solutions accordingly. Team members collaborate in a dynamic environment that values innovation, adaptability, and customer-centric thinking.\n\n**Role Description**\nThis is a full-time, on-site Mobile Application Developer role based in Trivandrum. The Mobile Application Developer will design, develop, test, and maintain mobile applications, ensuring high performance, quality, and responsiveness. Daily responsibilities include collaborating with product managers, designers, and other developers to refine requirements, implement new features, and improve existing functionality. The role involves writing clean, maintainable code, performing code reviews, troubleshooting and resolving bugs, and optimizing applications for different devices and operating systems. The developer will also stay current with mobile technologies and best practices to contribute to continuous improvement of the development process.\n\n**Qualifications**\n\n* Candidates should possess strong skills in Mobile Application Development and experience working with Mobile Applications across different platforms.\n* Candidates should possess skills in Application Development and Object-Oriented Programming (OOP) for building scalable, maintainable codebases.\n* Candidates should possess skills in\n  **Mobile (Flutter OR React Native OR Android / iOS)**\n  , including familiarity with relevant frameworks, tools, and App Store deployment practices.\n* Candidates should possess solid understanding of software development lifecycle, version control (e.g., Git), and agile methodologies.\n* Candidates should possess good problem-solving abilities, attention to detail, and the capacity to work collaboratively in cross-functional teams.\n* Candidates should possess a bachelor\u2019s degree in Computer Science, Engineering, or a related field, or equivalent practical experience.\n* Candidates should possess effective communication skills and the ability to adapt to evolving project requirements and technologies.",
+   "mustHave": [
+    "Flutter",
+    "React Native",
+    "SOLID",
+    "App Store"
+   ],
+   "goodToHave": [],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-22. Posted: 2026-12-22."
+  },
+  "li-4a850ff611": {
+   "added": "2026-12-22",
+   "company": "YouTrip",
+   "role": "Software Engineer - Mobile App Development",
+   "url": "https://www.linkedin.com/jobs/view/4496305724",
+   "location": "Chennai, Tamil Nadu, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "B",
+   "exp": "6+ yrs",
+   "jd": "YouTrip is the leading and fastest-growing multi-currency payment platform in Asia Pacific. In 2018, we pioneered the region's first multi-currency digital wallet. Now, YouTrip is the #1 multi-currency digital wallet trusted by millions across the region, processing over US$15 billion in total payment value annually.\u00a0\n\nOur consumer and business propositions - YouTrip and YouBiz - empower individuals and businesses with inclusive, accessible, and affordable financial solutions. YouTrip has raised over US$110 million to date, including its recent Series B round led by global venture capital firm Lightspeed Venture Partners\u2014underscoring strong investor confidence in its mission to transform digital financial services across the Asia Pacific.\u00a0\n\nRecognised as World Economic Forum's Global Innovator 2025, CNBC's World's Top Fintech Companies (2025, 2024), and LinkedIn's Top Startup (2024, 2023), YouTrip is dedicated to creating the next generation of digital finance services for consumers and businesses.\n\nValuing an entrepreneurial culture of diversity and inclusion, we are seeking driven individuals to join our fast-growing regional team as we push the boundaries of innovative fintech solutions.\u00a0\n\n**Job Description: Software Engineer- Mobile App Development**\n\nWe are looking for a passionate Mobile Developer to design, build and maintain high-performance applications using Flutter, delivering exceptional experience across both iOS and Android. You'll collaborate closely with product managers, and backend engineers to build features that delight users and scale with our growth.\n\n**Key Responsibilities**\n\n* Design, develop, and maintain mobile applications using Flutter that perform seamlessly across both iOS and Android platforms\n* Collaborate with designers, product managers, and backend developers to deliver high-quality features and user experiences\n* Ensure app performance, quality, and responsiveness of applications through optimization, profiling, and code reviews\n* Diagnose and resolve bugs, performance issues, and integration challenges with APIs and native modules\n* Develop and maintain automated tests (unit, widget, and integration) to ensure app reliability and stable releases\n* Work on hybrid modules that integrate Flutter with native iOS (Swift) and Android (Kotlin) components\n* Conduct peer reviews and mentor junior developers, promoting best practices and technical growth\n* Stay updated with latest Flutter, Dart, and mobile ecosystem advancements, adopting improvements into the app architecture\n\n**Requirements**\n\n* Bachelor's or Master's degree in Computer Science, Software Engineering, or a related field\n* Minimum of 6 years of professional experience in mobile app development\n* Proven experience in developing mobile applications using Flutter\n* Strong proficiency in Dart, with proven experience in Swift and/or Kotlin for native iOS/Android development\n* Solid understanding of mobile architectures, hybrid integration, and design patterns (e.g., BLoC, Provider, MVVM)\n* Experience with automated testing frameworks such as Appium, Espresso, or XCTest is a plus\n* Familiarity with RESTful APIs, secure data storage, analytics, and performance tuning\n* Strong problem-solving and debugging skills, with attention to clean, maintainable code\n* Excellent communication and collaboration skills, working effectively in cross-functional teams",
+   "mustHave": [
+    "Flutter",
+    "Dart",
+    "Bloc",
+    "Provider",
+    "Kotlin",
+    "Swift",
+    "MVVM",
+    "SOLID"
+   ],
+   "goodToHave": [],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-22. Posted: 2026-12-21."
+  },
+  "li-842dc711a3": {
+   "added": "2026-12-22",
+   "company": "Welocity.ai",
+   "role": "Senior Flutter Developer",
+   "url": "https://www.linkedin.com/jobs/view/4502846912",
+   "location": "Bengaluru, Karnataka, India",
+   "workplace": "hybrid",
+   "roleType": "flutter",
+   "fit": "B",
+   "exp": "6-9 yrs",
+   "jd": "**Overview**\nThis role is for a Senior Flutter Developer within a consulting environment, responsible for designing and delivering high-quality cross-platform mobile solutions for enterprise clients. The position requires strong hands-on expertise across Flutter, Python, FastAPI, and AWS to build scalable, secure, and maintainable applications. The developer will contribute to both mobile front-end delivery and backend service development, supporting end-to-end product engineering across the solution stack. This role operates in a hybrid delivery model and involves close collaboration with distributed engineering, QA, DevOps, and client-facing stakeholders. The ideal candidate will be a practical problem solver who can move quickly from technical design to implementation and production support in a fast-paced consulting setting.\n  \n  \nKey Responsibilities\n  \n  \n\n* Design, develop, and maintain cross-platform mobile applications using Flutter and Dart for enterprise use cases.\n* Build, enhance, and support backend services and RESTful APIs using Python and FastAPI.\n* Integrate AWS services into applications using Boto3 and other AWS-native capabilities to support scalable cloud solutions.\n* Implement and maintain application workflows with AWS services such as Lambda, S3, API Gateway, SQS, and CloudWatch where applicable.\n* Work with CI/CD pipelines to automate builds, testing, release packaging, and deployment across environments.\n* Collaborate with frontend, backend, QA, DevOps, and product stakeholders to deliver high-quality technical solutions.\n* Troubleshoot defects, debug application issues, and optimize performance across mobile and backend components.\n* Participate in code reviews, technical discussions, solution design sessions, and adherence to coding standards and SDLC practices.\n\n**Requirements**\n\n* 6-9 years of overall software development experience, with strong hands-on delivery in mobile and backend engineering.\n* Proven expertise in Flutter and Dart for building responsive, production-grade cross-platform mobile applications.\n* Strong programming experience in Python with practical exposure to backend application development.\n* Hands-on experience designing and maintaining RESTful APIs using FastAPI.\n* Demonstrated experience working with AWS services and integrating cloud capabilities into application architectures.\n* Practical experience using Boto3 to interact with AWS services from Python-based applications.\n* Familiarity with CI/CD pipelines, automated testing, deployment workflows, Git, and modern software delivery practices.\n\nEducation\n  \n  \nBachelor\u2019s degree in Computer Science, Information Technology, Electronics, or a closely related discipline.",
+   "mustHave": [
+    "Flutter",
+    "Dart",
+    "CI/CD",
+    "AWS"
+   ],
+   "goodToHave": [],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
    "status": "shortlisted",
    "notes": "Found by the morning pipeline 2026-12-22. Posted: 2026-12-21."
   }
