@@ -1,8 +1,8 @@
 {
  "date": "2026-12-24",
- "runs": 1,
- "raw_count": 7693,
- "new_count": 9,
+ "runs": 2,
+ "raw_count": 15643,
+ "new_count": 11,
  "jobs": {
   "in-3458bffdc9": {
    "added": "2026-12-24",
@@ -202,6 +202,57 @@
    "fit": "B",
    "exp": "5-7 yrs",
    "jd": "Job Title: Mobile App Developer\nLocation: Bangalore, India\nExperience: 5-7 Years\nResponsibilities:\nBSc in Electronics Engineering, Computer Engineering or Computer Science\n5+ years development experience with fluency in a compiled object oriented programming langue\n3+ years development experience with Dart\nExpert proficiency in Flutter\nStrong knowledge in the architecture and implementation of Mobile Applications\nStrong knowledge and experience in Responsive designs\nStrong knowledge in the Flutter eco-system and packages\nFluent in spoken and written English\nExcellent knowledge of data structures, algorithms and software design principles\nWorking knowledge of the full software development lifecycle including application architecture design\nDeep understanding of software design, OOP and design patterns\nProactivity with a focus on getting things done, strong attention to detail and ability to produce high-quality work within set deadlines\nExperience with maintain and evolving a deployed code base: clean designs, refactoring, maintainable codebase\nExperience in writing unit and functional tests (test driven development is a plus)\nExperience in network programming, event driven & asynchronous programming, single vs multithreaded programming\nSolid understanding of client/server communication, ie. REST, HTTPS\nStructured approach\nInterest in mobile technologies, integration of mobile solutions with cloud, embedded systems\nInterest in new technologies, curiosity to build new systems\nGood team-player and strong communication skills\nAbility to work efficiently and independently\nDebugging and critical thinking skills\nAndroid\nProficient in Java, Kotlin\nExpert proficiency in Flutter on Android\nStrong knowledge in the architecture and implementation of Android Applications\nDeep understanding of Android SDK\nWorking knowledge of Coroutines, Hilt, RxJava, Jetpack Navigation\nPlaystore management\niOS\nProficient in Objective C, Swift\nExpert proficiency in Flutter on iOS\nStrong knowledge in the architecture and implementation of iOS Applications\nDeep understanding of iOS SDK\nWorking knowledge of Cocoa, Delegation, Storyboards, Protocols, swiftUI\nApp store management\nNice to Have:\nContinuous integration systems, ie. Jenkins\nExperience with or have a strong motivation to work with MVVM Design\nPattern, Databinding, etc.\nAI & ML usage and integration in mobile apps",
+   "mustHave": [
+    "Flutter",
+    "Dart",
+    "Kotlin",
+    "Java",
+    "Swift",
+    "SwiftUI",
+    "Android SDK",
+    "iOS SDK",
+    "REST",
+    "SOLID",
+    "App Store",
+    "Play Store"
+   ],
+   "goodToHave": [
+    "MVVM"
+   ],
+   "source": "Auto: HFJobs",
+   "applyType": "HFJobs",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-24. Posted: 2026-12-23."
+  },
+  "li-96ae26fd69": {
+   "added": "2026-12-24",
+   "company": "JSM Consulting Inc.",
+   "role": "Flutter Developer (3\ufffd4 years)",
+   "url": "https://www.linkedin.com/jobs/view/4506145485",
+   "location": "Pune Division, Maharashtra, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-24. Posted: 2026-12-24."
+  },
+  "hf-d1c83d202b": {
+   "added": "2026-12-24",
+   "company": "People's Growth HR Solutions",
+   "role": "Mobile App Developer",
+   "url": "https://www.careers-page.com/peoples-growth-hr-solutions/job/L45XV865",
+   "location": "Bangalore, Karnataka, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "B",
+   "exp": "7-9 yrs",
+   "jd": "Job Title: Mobile App Developer\nLocation: Bangalore, India\nExperience: 7-9 Years\nResponsibilities:\nBSc in Electronics Engineering, Computer Engineering or Computer Science\n5+ years development experience with fluency in a compiled object oriented programming langue\n3+ years development experience with Dart\nExpert proficiency in Flutter\nStrong knowledge in the architecture and implementation of Mobile Applications\nStrong knowledge and experience in Responsive designs\nStrong knowledge in the Flutter eco-system and packages\nFluent in spoken and written English\nExcellent knowledge of data structures, algorithms and software design principles\nWorking knowledge of the full software development lifecycle including application architecture design\nDeep understanding of software design, OOP and design patterns\nProactivity with a focus on getting things done, strong attention to detail and ability to produce high-quality work within set deadlines\nExperience with maintain and evolving a deployed code base: clean designs, refactoring, maintainable codebase\nExperience in writing unit and functional tests (test driven development is a plus)\nExperience in network programming, event driven & asynchronous programming, single vs multithreaded programming\nSolid understanding of client/server communication, ie. REST, HTTPS\nStructured approach\nInterest in mobile technologies, integration of mobile solutions with cloud, embedded systems\nInterest in new technologies, curiosity to build new systems\nGood team-player and strong communication skills\nAbility to work efficiently and independently\nDebugging and critical thinking skills\nAndroid\nProficient in Java, Kotlin\nExpert proficiency in Flutter on Android\nStrong knowledge in the architecture and implementation of Android Applications\nDeep understanding of Android SDK\nWorking knowledge of Coroutines, Hilt, RxJava, Jetpack Navigation\nPlaystore management\niOS\nProficient in Objective C, Swift\nExpert proficiency in Flutter on iOS\nStrong knowledge in the architecture and implementation of iOS Applications\nDeep understanding of iOS SDK\nWorking knowledge of Cocoa, Delegation, Storyboards, Protocols, swiftUI\nApp store management\nNice to Have:\nContinuous integration systems, ie. Jenkins\nExperience with or have a strong motivation to work with MVVM Design\nPattern, Databinding, etc.\nAI & ML usage and integration in mobile apps",
    "mustHave": [
     "Flutter",
     "Dart",
