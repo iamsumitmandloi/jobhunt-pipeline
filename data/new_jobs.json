@@ -1,8 +1,8 @@
 {
  "date": "2026-12-25",
- "runs": 1,
- "raw_count": 7379,
- "new_count": 5,
+ "runs": 2,
+ "raw_count": 14796,
+ "new_count": 6,
  "jobs": {
   "in-4a4cd1605b": {
    "added": "2026-12-25",
@@ -121,6 +121,29 @@
    "applyType": "Naukri",
    "status": "shortlisted",
    "notes": "Found by the morning pipeline 2026-12-25. Posted: 2026-12-24."
+  },
+  "li-3b5dbd14d2": {
+   "added": "2026-12-25",
+   "company": "OpinionKings",
+   "role": "UI/UX Design Engineer \u2013 Android, iOS & Web",
+   "url": "https://www.linkedin.com/jobs/view/4506348086",
+   "location": "India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "B",
+   "exp": "4-6 yrs",
+   "jd": "**Company:**\nOpinionKings\n\n**Job Type:**\nFull-time\n\n**Experience:**\n4\u20136 years\n\nAbout OpinionKings\n\nOpinionKings is building a next-generation platform at the intersection of social media, short-form content, and prediction markets, enabling users to discover information, engage with communities, and trade on real-world events.\n\nAbout the Role\n\nWe are seeking a talented UI/UX Design Engineer with a strong combination of product design, interaction design, and frontend engineering skills. You will be responsible for delivering intuitive, visually compelling, and consistent user experiences across Android, iOS, and web applications.\n\nKey Responsibilities\n\n* Own the end-to-end UI/UX design process across mobile and web platforms.\n* Create user flows, wireframes, high-fidelity designs, and interactive prototypes.\n* Build and maintain scalable, cross-platform design systems.\n* Translate Figma designs into production-ready frontend components.\n* Design intuitive trading interfaces, dashboards, social feeds, and content discovery experiences.\n* Develop engaging micro-interactions, transitions, and animations.\n* Conduct usability testing and continuously improve user experiences.\n* Collaborate closely with product managers, developers, and stakeholders.\n* Leverage product analytics and user feedback to optimize engagement and conversion.\n* Ensure accessibility, responsiveness, performance, and design consistency.\n\nRequired Qualifications\n\n* 4\u20136 years of professional experience in UI/UX design and frontend development.\n* Advanced proficiency in Figma, including Auto Layout, components, variables, and design tokens.\n* Demonstrated experience designing Android, iOS, and web applications.\n* Strong understanding of Material Design and Apple Human Interface Guidelines.\n* Proficiency in React, TypeScript, HTML, and CSS.\n* Experience with React Native, Flutter, or native mobile development.\n* Strong knowledge of typography, visual hierarchy, color theory, and interaction design.\n* Experience building and maintaining reusable component libraries.\n* Excellent communication, collaboration, and problem-solving skills.\n* Strong portfolio demonstrating product design and frontend implementation capabilities.\n\nPreferred Qualifications\n\n* Experience in fintech, trading platforms, consumer technology, or social networking applications.\n* Familiarity with PostHog, product analytics, heatmaps, and A/B testing.\n* Experience with motion design and frontend animation libraries.\n* Familiarity with AI-assisted design and development tools.\n* Experience working in fast-paced startup environments.\n\nWhy Join OpinionKings?\n\n* Build innovative consumer-facing products from the ground up.\n* Take ownership of design across multiple platforms.\n* Collaborate directly with product and technology leadership.\n* Shape the user experience of an emerging financial technology platform.\n\n**Applicants must submit a r\u00e9sum\u00e9 and a portfolio showcasing their mobile and web application design work.**",
+   "mustHave": [
+    "Flutter",
+    "React Native",
+    "Animations",
+    "TypeScript"
+   ],
+   "goodToHave": [],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-25. Posted: 2026-12-25."
   }
  }
 }
