@@ -1,4 +1,4 @@
-greenhouse/tide: 84
+greenhouse/tide: 81
 greenhouse/nascompany: 6
 greenhouse/degreed: 0
 greenhouse/pistontechnologies: 5
@@ -22,7 +22,7 @@ greenhouse/talkdesk2: 43
 greenhouse/razorpaysoftwareprivatelimited: 20
 greenhouse/databricks: 719
 lever/cred: 15
-lever/jobgether: 3000
+lever/jobgether: 2462
 lever/smart-working-solutions: 8
 lever/weekdayworks: 60
 lever/xagroup: 404
@@ -32,132 +32,132 @@ lever/paytm: 188
 ashby/FlutterFlow: 3
 ashby/supabase: 78
 ashby/ramp: 178
-workable/weekday-1: 1354
+workable/weekday-1: 1353
 workable/netguru: 24
 workable/youtrip: 66
 smartrecruiters/Attain1: 0
 smartrecruiters/Avaloq: 0
 recruitee/ember: 19
-indeed 'flutter developer' India: 5
-indeed 'flutter developer' Mumbai: 1
+indeed 'flutter developer' India: 2
+indeed 'flutter developer' Mumbai: 0
 indeed 'flutter developer' Bengaluru: 0
 indeed 'flutter developer' Pune: 0
 indeed 'flutter developer' Hyderabad: 0
-indeed 'flutter developer' Remote: 1
-indeed 'senior flutter' India: 0
+indeed 'flutter developer' Remote: 0
+indeed 'senior flutter' India: 2
 indeed 'senior flutter' Mumbai: 0
 indeed 'senior flutter' Bengaluru: 0
 indeed 'senior flutter' Pune: 0
 indeed 'senior flutter' Hyderabad: 0
 indeed 'senior flutter' Remote: 0
-indeed 'flutter engineer' India: 2
-indeed 'flutter engineer' Mumbai: 1
+indeed 'flutter engineer' India: 1
+indeed 'flutter engineer' Mumbai: 0
 indeed 'flutter engineer' Bengaluru: 0
 indeed 'flutter engineer' Pune: 0
 indeed 'flutter engineer' Hyderabad: 0
 indeed 'flutter engineer' Remote: 0
-indeed 'android developer' India: 26
-indeed 'android developer' Mumbai: 2
-indeed 'android developer' Bengaluru: 3
-indeed 'android developer' Pune: 5
-indeed 'android developer' Hyderabad: 5
-indeed 'android developer' Remote: 6
-indeed 'ios developer' India: 20
-indeed 'ios developer' Mumbai: 1
-indeed 'ios developer' Bengaluru: 4
-indeed 'ios developer' Pune: 4
-indeed 'ios developer' Hyderabad: 4
-indeed 'ios developer' Remote: 3
-indeed 'mobile developer' India: 10
-indeed 'mobile developer' Mumbai: 1
-indeed 'mobile developer' Bengaluru: 1
+indeed 'android developer' India: 7
+indeed 'android developer' Mumbai: 0
+indeed 'android developer' Bengaluru: 0
+indeed 'android developer' Pune: 0
+indeed 'android developer' Hyderabad: 0
+indeed 'android developer' Remote: 0
+indeed 'ios developer' India: 6
+indeed 'ios developer' Mumbai: 0
+indeed 'ios developer' Bengaluru: 0
+indeed 'ios developer' Pune: 0
+indeed 'ios developer' Hyderabad: 0
+indeed 'ios developer' Remote: 0
+indeed 'mobile developer' India: 5
+indeed 'mobile developer' Mumbai: 0
+indeed 'mobile developer' Bengaluru: 0
 indeed 'mobile developer' Pune: 0
-indeed 'mobile developer' Hyderabad: 2
-indeed 'mobile developer' Remote: 2
-indeed 'mobile engineer' India: 57
-indeed 'mobile engineer' Mumbai: 4
-indeed 'mobile engineer' Bengaluru: 5
-indeed 'mobile engineer' Pune: 8
-indeed 'mobile engineer' Hyderabad: 13
-indeed 'mobile engineer' Remote: 7
+indeed 'mobile developer' Hyderabad: 0
+indeed 'mobile developer' Remote: 1
+indeed 'mobile engineer' India: 20
+indeed 'mobile engineer' Mumbai: 1
+indeed 'mobile engineer' Bengaluru: 3
+indeed 'mobile engineer' Pune: 3
+indeed 'mobile engineer' Hyderabad: 5
+indeed 'mobile engineer' Remote: 1
 linkedin 'flutter developer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter developer' Mumbai: 2
-linkedin 'flutter developer' Bengaluru: 18
-linkedin 'flutter developer' Pune: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter developer' Hyderabad: 5
-linkedin 'flutter developer' Remote: 60
+linkedin 'flutter developer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter developer' Bengaluru: 13
+linkedin 'flutter developer' Pune: 6
+linkedin 'flutter developer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter developer' Remote: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'senior flutter' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'senior flutter' Mumbai: 4
-linkedin 'senior flutter' Bengaluru: 21
-linkedin 'senior flutter' Pune: 13
-linkedin 'senior flutter' Hyderabad: 7
-linkedin 'senior flutter' Remote: 60
+linkedin 'senior flutter' Mumbai: 0
+linkedin 'senior flutter' Bengaluru: 18
+linkedin 'senior flutter' Pune: 7
+linkedin 'senior flutter' Hyderabad: 2
+linkedin 'senior flutter' Remote: 40
 linkedin 'flutter engineer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter engineer' Mumbai: 4
-linkedin 'flutter engineer' Bengaluru: 34
-linkedin 'flutter engineer' Pune: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter engineer' Hyderabad: 9
-linkedin 'flutter engineer' Remote: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter engineer' Mumbai: 1
+linkedin 'flutter engineer' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter engineer' Pune: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter engineer' Hyderabad: 6
+linkedin 'flutter engineer' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'android developer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'android developer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'android developer' Bengaluru: 33
-linkedin 'android developer' Pune: 20
-linkedin 'android developer' Hyderabad: 16
-linkedin 'android developer' Remote: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'ios developer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'android developer' Mumbai: 1
+linkedin 'android developer' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'android developer' Pune: 10
+linkedin 'android developer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'android developer' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'ios developer' India: 42
 linkedin 'ios developer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'ios developer' Bengaluru: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'ios developer' Pune: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'ios developer' Hyderabad: 11
-linkedin 'ios developer' Remote: 40 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile developer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'ios developer' Bengaluru: 12
+linkedin 'ios developer' Pune: 5
+linkedin 'ios developer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'ios developer' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile developer' India: 40 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'mobile developer' Mumbai: 5
-linkedin 'mobile developer' Bengaluru: 60
-linkedin 'mobile developer' Pune: 40 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile developer' Hyderabad: 42
-linkedin 'mobile developer' Remote: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile engineer' India: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile engineer' Mumbai: 6
-linkedin 'mobile engineer' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile developer' Bengaluru: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile developer' Pune: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile developer' Hyderabad: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile developer' Remote: 50 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile engineer' India: 60
+linkedin 'mobile engineer' Mumbai: 5
+linkedin 'mobile engineer' Bengaluru: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'mobile engineer' Pune: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile engineer' Hyderabad: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'mobile engineer' Remote: 50 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-naukri 'flutter developer' India: 16
-naukri 'flutter developer' Mumbai: 3
-naukri 'flutter developer' Bengaluru: 7
-naukri 'flutter developer' Pune: 6
-naukri 'flutter developer' Hyderabad: 4
+linkedin 'mobile engineer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'mobile engineer' Remote: 40 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+naukri 'flutter developer' India: 8
+naukri 'flutter developer' Mumbai: 0
+naukri 'flutter developer' Bengaluru: 1
+naukri 'flutter developer' Pune: 2
+naukri 'flutter developer' Hyderabad: 1
 naukri 'senior flutter' India: 60
-naukri 'senior flutter' Mumbai: 60
+naukri 'senior flutter' Mumbai: 28
 naukri 'senior flutter' Bengaluru: 60
-naukri 'senior flutter' Pune: 60
+naukri 'senior flutter' Pune: 56
 naukri 'senior flutter' Hyderabad: 60
-naukri 'flutter engineer' India: 1
-naukri 'flutter engineer' Mumbai: 1
-naukri 'flutter engineer' Bengaluru: 1
-naukri 'flutter engineer' Pune: 1
-naukri 'flutter engineer' Hyderabad: 1
-naukri 'android developer' India: 53
-naukri 'android developer' Mumbai: 5
-naukri 'android developer' Bengaluru: 34
-naukri 'android developer' Pune: 11
-naukri 'android developer' Hyderabad: 9
-naukri 'ios developer' India: 54
-naukri 'ios developer' Mumbai: 5
-naukri 'ios developer' Bengaluru: 34
-naukri 'ios developer' Pune: 10
-naukri 'ios developer' Hyderabad: 10
-naukri 'mobile developer' India: 60
-naukri 'mobile developer' Mumbai: 6
-naukri 'mobile developer' Bengaluru: 34
-naukri 'mobile developer' Pune: 15
-naukri 'mobile developer' Hyderabad: 13
-naukri 'mobile engineer' India: 30
-naukri 'mobile engineer' Mumbai: 2
-naukri 'mobile engineer' Bengaluru: 12
-naukri 'mobile engineer' Pune: 7
-naukri 'mobile engineer' Hyderabad: 4
+naukri 'flutter engineer' India: 0
+naukri 'flutter engineer' Mumbai: 0
+naukri 'flutter engineer' Bengaluru: 0
+naukri 'flutter engineer' Pune: 0
+naukri 'flutter engineer' Hyderabad: 0
+naukri 'android developer' India: 2
+naukri 'android developer' Mumbai: 0
+naukri 'android developer' Bengaluru: 1
+naukri 'android developer' Pune: 1
+naukri 'android developer' Hyderabad: 1
+naukri 'ios developer' India: 3
+naukri 'ios developer' Mumbai: 0
+naukri 'ios developer' Bengaluru: 1
+naukri 'ios developer' Pune: 0
+naukri 'ios developer' Hyderabad: 1
+naukri 'mobile developer' India: 7
+naukri 'mobile developer' Mumbai: 0
+naukri 'mobile developer' Bengaluru: 2
+naukri 'mobile developer' Pune: 2
+naukri 'mobile developer' Hyderabad: 2
+naukri 'mobile engineer' India: 11
+naukri 'mobile engineer' Mumbai: 0
+naukri 'mobile engineer' Bengaluru: 6
+naukri 'mobile engineer' Pune: 4
+naukri 'mobile engineer' Hyderabad: 7
 hf_dataset: jobs_0.parquet rows=50000 kept=0
 hf_dataset: jobs_1.parquet rows=50000 kept=0
 hf_dataset: jobs_2.parquet rows=50000 kept=1
-raw=7417 new=1 skipped=7416
+raw=6597 new=1 skipped=6596
