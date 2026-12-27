@@ -1,31 +1,58 @@
 {
- "date": "2026-12-26",
- "runs": 2,
- "raw_count": 13248,
- "new_count": 1,
+ "date": "2026-12-27",
+ "runs": 1,
+ "raw_count": 6557,
+ "new_count": 2,
  "jobs": {
-  "li-56d1dd9120": {
-   "added": "2026-12-26",
-   "company": "Kidde Global Solutions",
+  "in-606f8fe89b": {
+   "added": "2026-12-27",
+   "company": "Study Palace Hub Pvt. Ltd.",
    "role": "Mobile App Developer",
-   "url": "https://www.linkedin.com/jobs/view/4472906941",
-   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.indeed.com/viewjob?jk=32e4ea8096fa9ec9",
+   "location": "DL, India",
    "workplace": "onsite",
    "roleType": "flutter",
-   "fit": "B",
-   "exp": "6+ yrs",
-   "jd": "**The Next Level of Fire & Life Safety Leadership**\nWith more than two centuries of combined history, brands like Kidde, Kidde Commercial, Edwards, GST, Badger, and Aritech have been leading the way in protecting people and property around the world. Now, we\u2019re taking that leadership to the next level. Kidde Global Solutions brings together the most trusted and iconic brands in safety, building upon our shared experience and expertise to address the needs and challenges of more customers in more places. With an unmatched portfolio of solutions and services, and a commitment to constant innovation we\u2019re elevating the standards for an entire industry \u2013 and establishing the next level of fire and life safety leadership.\n  \n  \nAt Kidde Global Solutions, you\u2019re joining a global technology leader in fire and life safety solutions and our employees are the heart of it all. With industry-defining brands in life safety and security, you\u2019ll be part of a legacy of leadership working with cutting-edge technologies that protect lives and property worldwide. As a leading fire safety brand, our mission is to provide solutions that protect people and property from the effects of fire and related hazards. We\u2019re committed to expanding our impact and providing dynamic opportunities for growth within our team. You\u2019ll be part of a company that prioritizes quality, integrity, collaboration, and customer care, with the resources, training, and incentives to ensure your success every step of the way.\n  \n  \n**About This Role**\nWe are seeking a mobile app developer to maintain the Mobile app and help modernize it for future product needs. The app supports the Intrusion platform and the Security product range across Android and iOS.\n  \n  \nThe ideal candidate has hands-on experience with C#, .NET MAUI and mobile app development and can also support migration planning and delivery for Flutter-based mobile applications.\n  \n  \n**Key Responsibilities**\n\n* Develop, maintain and improve the mobile app for Android and iOS using C#, .NET MAUI and XAML.\n* Support migration of existing mobile app features to Flutter, including UI, business logic, native integrations and platform-specific capabilities.\n* Work with Security panels and security products using secure APIs, WebSockets and socket connections.\n* Maintain the current binary protocol, including message handling, validation, reconnection and error recovery.\n* Build app features for user management, alarms, events, status information, mobile control and remote access.\n* Maintain secure WebViews, authentication flows, session handling and recovery from connection failures.\n* Integrate native Android and iOS SDKs or plug-ins for video, notifications, secure storage and platform features.\n* Troubleshoot issues across the app, native plug-ins, panel communications, networks, Android and iOS.\n* Implement secure communications using HTTPS/TLS, authenticated socket sessions and the encryption required by each panel generation.\n* Maintain AES encryption, secure session establishment, message authentication, certificate validation and key handling where required.\n* Protect credentials, tokens, encryption keys, certificates and sensitive user or security information using approved mobile secure-storage facilities.\n* Validate data received through binary protocols, HTTPS APIs, WebSockets, notifications and WebViews.\n\n**Basic Qualifications**\n\n* Bachelor's degree\n* 6+ years experience in the following: C#, .NET MAUI and .NET MAUI XAML, Android and iOS mobile development, Flutter and Dart for app migration and future, mobile development, Visual Studio, Android tools and Xcode for development, debugging and release activities.\n\n**Preferred Qualifications**\n\n* Strong experience in C# and mobile app development.\n* Hands-on experience with .NET MAUI, XAML, Android and iOS.\n* Working knowledge of Flutter and Dart, especially for migration from existing native or .NET MAUI apps.\n* Experience with HTTPS, WebSockets, TCP sockets, JSON and binary protocols.\n* Understanding of mobile security, encryption, certificates, secure storage and authentication.\n* Experience integrating native Android and iOS libraries, video SDKs, WebViews and push notifications.\n* Good troubleshooting, testing and documentation skills.\n* JIRA for requirements, task management, defect tracking and release coordination.\n* SVN for source control, branching, merging and release tagging.\n* Jenkins for continuous integration, automated builds, testing, packaging and controlled release workflows.\n* Visual Studio and the .NET SDK, together with Android and Apple development, testing, profiling and signing tools.\n* Unit, integration and protocol testing, including simulation of Security panel communications.\n* Code reviews, defect investigation, release verification and clear technical documentation.\n* Security, access-control, alarm or building-control mobile applications.\n* Direct communication with embedded controllers or security panels.\n* Knowledge of security products.\n* Video streaming, codecs, native multimedia SDKs or application-store release processes.\n* Experience migrating apps to Flutter or building cross-platform Flutter applications.\n\n**World Leaders in Fire and Life Safety**\nKidde Global Solutions is a world leader in fire & life safety solutions tailored for complex commercial facilities to homes. Through iconic, industry-defining brands including Kidde, Kidde Commercial, Edwards, GST, Badger, and Aritech, we provide residential and commercial customers with advanced solutions and services to protect people and property in a wide range of applications, all around the globe.",
+   "fit": "C",
+   "exp": "2+ yrs",
+   "jd": "Job Description \u2013 Mobile App Developer\n\nCompany: WIFRIT TECH PRIVATE LIMITED\n\nPosition: Mobile App Developer\n\nExperience: 2+ Years\n\nJob Type: Full-Time\n\nLocation: Delhi / NSP\n\nAbout the Company\n\nWIFRIT TECH PRIVATE LIMITED is a technology-driven company focused on building innovative web and mobile applications, software solutions, and digital products for businesses.\n\nKey Responsibilities\n\n\\* Design, develop, and maintain high-quality mobile applications for Android and iOS platforms.\n\n\\* Build responsive, user-friendly, and scalable mobile app interfaces.\n\n\\* Integrate REST APIs, third-party services, and backend systems.\n\n\\* Work with backend developers, UI/UX designers, and other team members.\n\n\\* Debug, test, and optimize applications for performance and reliability.\n\n\\* Implement secure authentication, push notifications, payment gateways, and other app functionalities.\n\n\\* Publish and maintain applications on Google Play Store and Apple App Store.\n\n\\* Participate in code reviews and follow development best practices.\n\nRequired Skills\n\n\\* Strong experience in React Native or Flutter.\n\n\\* Good knowledge of JavaScript/TypeScript or Dart.\n\n\\* Understanding of Android and iOS application development.\n\n\\* Experience with REST APIs and third-party API integrations.\n\n\\* Knowledge of Firebase, push notifications, and authentication.\n\n\\* Familiarity with Git/GitHub and version control.\n\n\\* Understanding of mobile app architecture, debugging, and performance optimization.\n\n\\* Knowledge of app deployment and store publishing.\n\nPreferred Qualifications\n\n\\* Bachelor\u2019s degree in Computer Science, IT, or a related field.\n\n\\* Experience working on live mobile applications.\n\n\\* Knowledge of native Android (Kotlin/Java) or iOS (Swift) development will be an added advantage.\n\nWhat We Are Looking For\n\nA motivated developer who can independently handle mobile app development tasks, collaborate with the team, troubleshoot technical challenges, and deliver quality applications within deadlines.\n\nInterested candidates can share their updated resumes along with links to their previous mobile applications or portfolio.\n\nPay: \u20b9400,000.00 - \u20b9500,000.00 per year\n\nWork Location: In person",
    "mustHave": [
     "Flutter",
-    "Dart"
+    "Dart",
+    "React Native",
+    "Firebase",
+    "REST",
+    "App Store",
+    "Play Store",
+    "Push notifications",
+    "TypeScript"
    ],
    "goodToHave": [
-    "Push notifications"
+    "Kotlin",
+    "Java",
+    "Swift"
    ],
-   "source": "Auto: Linkedin",
-   "applyType": "Linkedin",
+   "source": "Auto: Indeed",
+   "applyType": "Indeed",
    "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-26. Posted: 2026-12-25."
+   "notes": "Found by the morning pipeline 2026-12-27. Posted: 2026-12-26."
+  },
+  "nk-014df70eef": {
+   "added": "2026-12-27",
+   "company": "Gantrix Technologies Pvt Ltd",
+   "role": "Flutter Developer",
+   "url": "https://www.naukri.com/job-listings-flutter-developer-gantrix-technologies-pvt-ltd-mumbai-0-to-5-years-261226004992",
+   "location": "Mumbai(Thane West), India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Naukri",
+   "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-27. Posted: 2026-12-26."
   }
  }
 }
