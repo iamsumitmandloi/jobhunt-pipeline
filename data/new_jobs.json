@@ -1,58 +1,7 @@
 {
- "date": "2026-12-27",
- "runs": 2,
- "raw_count": 13125,
- "new_count": 2,
- "jobs": {
-  "in-606f8fe89b": {
-   "added": "2026-12-27",
-   "company": "Study Palace Hub Pvt. Ltd.",
-   "role": "Mobile App Developer",
-   "url": "https://in.indeed.com/viewjob?jk=32e4ea8096fa9ec9",
-   "location": "DL, India",
-   "workplace": "onsite",
-   "roleType": "flutter",
-   "fit": "C",
-   "exp": "2+ yrs",
-   "jd": "Job Description \u2013 Mobile App Developer\n\nCompany: WIFRIT TECH PRIVATE LIMITED\n\nPosition: Mobile App Developer\n\nExperience: 2+ Years\n\nJob Type: Full-Time\n\nLocation: Delhi / NSP\n\nAbout the Company\n\nWIFRIT TECH PRIVATE LIMITED is a technology-driven company focused on building innovative web and mobile applications, software solutions, and digital products for businesses.\n\nKey Responsibilities\n\n\\* Design, develop, and maintain high-quality mobile applications for Android and iOS platforms.\n\n\\* Build responsive, user-friendly, and scalable mobile app interfaces.\n\n\\* Integrate REST APIs, third-party services, and backend systems.\n\n\\* Work with backend developers, UI/UX designers, and other team members.\n\n\\* Debug, test, and optimize applications for performance and reliability.\n\n\\* Implement secure authentication, push notifications, payment gateways, and other app functionalities.\n\n\\* Publish and maintain applications on Google Play Store and Apple App Store.\n\n\\* Participate in code reviews and follow development best practices.\n\nRequired Skills\n\n\\* Strong experience in React Native or Flutter.\n\n\\* Good knowledge of JavaScript/TypeScript or Dart.\n\n\\* Understanding of Android and iOS application development.\n\n\\* Experience with REST APIs and third-party API integrations.\n\n\\* Knowledge of Firebase, push notifications, and authentication.\n\n\\* Familiarity with Git/GitHub and version control.\n\n\\* Understanding of mobile app architecture, debugging, and performance optimization.\n\n\\* Knowledge of app deployment and store publishing.\n\nPreferred Qualifications\n\n\\* Bachelor\u2019s degree in Computer Science, IT, or a related field.\n\n\\* Experience working on live mobile applications.\n\n\\* Knowledge of native Android (Kotlin/Java) or iOS (Swift) development will be an added advantage.\n\nWhat We Are Looking For\n\nA motivated developer who can independently handle mobile app development tasks, collaborate with the team, troubleshoot technical challenges, and deliver quality applications within deadlines.\n\nInterested candidates can share their updated resumes along with links to their previous mobile applications or portfolio.\n\nPay: \u20b9400,000.00 - \u20b9500,000.00 per year\n\nWork Location: In person",
-   "mustHave": [
-    "Flutter",
-    "Dart",
-    "React Native",
-    "Firebase",
-    "REST",
-    "App Store",
-    "Play Store",
-    "Push notifications",
-    "TypeScript"
-   ],
-   "goodToHave": [
-    "Kotlin",
-    "Java",
-    "Swift"
-   ],
-   "source": "Auto: Indeed",
-   "applyType": "Indeed",
-   "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-27. Posted: 2026-12-26."
-  },
-  "nk-014df70eef": {
-   "added": "2026-12-27",
-   "company": "Gantrix Technologies Pvt Ltd",
-   "role": "Flutter Developer",
-   "url": "https://www.naukri.com/job-listings-flutter-developer-gantrix-technologies-pvt-ltd-mumbai-0-to-5-years-261226004992",
-   "location": "Mumbai(Thane West), India",
-   "workplace": "onsite",
-   "roleType": "flutter",
-   "fit": "C",
-   "exp": "",
-   "jd": "",
-   "mustHave": [],
-   "goodToHave": [],
-   "source": "Auto: Naukri",
-   "applyType": "Naukri",
-   "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-27. Posted: 2026-12-26."
-  }
- }
+ "date": "2026-12-28",
+ "runs": 1,
+ "raw_count": 6475,
+ "new_count": 0,
+ "jobs": {}
 }
