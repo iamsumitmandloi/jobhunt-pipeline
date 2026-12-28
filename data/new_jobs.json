@@ -1,7 +1,26 @@
 {
  "date": "2026-12-28",
- "runs": 1,
- "raw_count": 6475,
- "new_count": 0,
- "jobs": {}
+ "runs": 2,
+ "raw_count": 10780,
+ "new_count": 1,
+ "jobs": {
+  "nk-fb0f05a2f6": {
+   "added": "2026-12-28",
+   "company": "Clover Infotech",
+   "role": "Flutter Developer",
+   "url": "https://www.naukri.com/job-listings-flutter-developer-clover-infotech-bengaluru-5-to-10-years-281226012197",
+   "location": "Bengaluru, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Naukri",
+   "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-28. Posted: 2026-12-28."
+  }
+ }
 }
