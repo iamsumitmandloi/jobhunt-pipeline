@@ -1,8 +1,8 @@
 {
  "date": "2026-12-29",
- "runs": 1,
- "raw_count": 6277,
- "new_count": 11,
+ "runs": 2,
+ "raw_count": 12667,
+ "new_count": 12,
  "jobs": {
   "in-243b0f0118": {
    "added": "2026-12-29",
@@ -219,6 +219,29 @@
    "applyType": "Naukri",
    "status": "shortlisted",
    "notes": "Found by the morning pipeline 2026-12-29. Posted: 2026-12-28."
+  },
+  "in-21218cfc26": {
+   "added": "2026-12-29",
+   "company": "Sketch Brahma Technologies",
+   "role": "Flutter Developer",
+   "url": "https://sketchbrahma.com/careers",
+   "location": "KA, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "B",
+   "exp": "2+ yrs",
+   "jd": "Our core values\n  \n  \nInnovation\n  \n  \nWe foster a culture of continuous learning and encourage creative thinking to drive innovation and stay ahead in a rapidly evolving industry.\n  \n  \nCustomer Focus\n  \n  \nDedicated to surpassing customer expectations by understanding needs and delivering solutions that meet objectives.\n  \n  \nCollaboration\n  \n  \nWe believe in the power of teamwork and collaboration, valuing diverse perspectives and working together to achieve common goals.\n  \nThe perks of working with us\n  \n  \nCompetitive Compensation\n  \n  \nFlexible Work Schedule\n  \n  \nProfessional Development\n  \n  \nSocial Gatherings\n  \n  \nHealth Benefits\n  \n  \nWellness Programs\n  \nRole\n  \nFlutter Developer\n  \n  \nLocation\n  \nBangalore\n  \n  \nExperience\n  \n2+ Years\n  \n  \nJob Responsibilities\n  \n  \nDevelop high-quality mobile applications using the Flutter framework.\n  \n  \nCollaborate with cross-functional teams to define, design, and ship new features.\n  \n  \nWrite clean, maintainable, and efficient code.\n  \n  \nEnsure the performance, quality, and responsiveness of applications.\n  \n  \nIdentify and fix bugs and performance bottlenecks.\n  \n  \nContinuously discover, evaluate, and implement new technologies to maximize development efficiency.\n  \n  \nParticipate in code reviews to maintain code quality standards.\n  \n  \nStay up to date with the latest industry trends and advancements in mobile technologies.\n  \n  \nRequirements\n  \n  \n2+ years of professional experience in mobile application development using Flutter.\n  \n  \nStrong understanding of Flutter framework, Dart programming language, and mobile app development concepts.\n  \n  \nExperience working with RESTful APIs and integrating third-party libraries.\n  \n  \nProficient in UI design principles and responsive design techniques.\n  \n  \nKnowledge of version control systems, such as Git.\n  \n  \nFamiliarity with agile development methodologies.\n  \n  \nSolid problem-solving skills and attention to detail.\n  \n  \nStrong communication and collaboration skills.\n  \n  \nAbility to work effectively in a fast-paced, dynamic environment.\n  \n  \nExperience with other mobile development frameworks (e.g., React Native) is a plus.\n  \n  \nApply to this job",
+   "mustHave": [
+    "Flutter",
+    "Dart",
+    "React Native",
+    "SOLID"
+   ],
+   "goodToHave": [],
+   "source": "Auto: Indeed",
+   "applyType": "Indeed",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-29. Posted: 2026-12-29."
   }
  }
 }
