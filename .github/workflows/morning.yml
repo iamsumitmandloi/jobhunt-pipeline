@@ -12,7 +12,7 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,8 +27,8 @@ jobs:
           FIREBASE_USER_EMAIL: ${{ secrets.FIREBASE_USER_EMAIL || vars.FIREBASE_USER_EMAIL }}
         run: python src/sync_firestore.py --export-seen /tmp/tracker_export.json
       - name: Run morning job fetch
-        run: python src/run.py --tracker /tmp/tracker_export.json
-      - name: Push new matches to Flutter Job Hunt Firestore
+        run: python src/run.py --tracker /tmp/tracker_export.json --time-budget 1080
+      - name: Push new A/B matches to Flutter Job Hunt Firestore
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           FIREBASE_UID: ${{ secrets.FIREBASE_UID || vars.FIREBASE_UID }}
@@ -36,7 +36,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-helium' }}
           CANDIDATE_NOTES: ${{ secrets.CANDIDATE_NOTES }}
-        run: python src/sync_firestore.py --push --input data/new_jobs.json --c-action skip --max-enrich 25
+        run: python src/sync_firestore.py --push --input data/new_jobs.json --c-action ignore --drop-skipped --max-enrich 25
       - name: Remove temp export before git commit
         if: always()
         run: rm -f /tmp/tracker_export.json

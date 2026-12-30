@@ -32,5 +32,6 @@ python -m unittest discover -s tests
 If you connect a Firebase project (such as Flutter Job Hunt), add these **GitHub Repository Secrets** (the workflow safely skips Firestore push when absent):
 - `FIREBASE_SERVICE_ACCOUNT`: Firebase Admin service-account JSON.
 - `FIREBASE_UID` (or `FIREBASE_USER_EMAIL`): Target user UID under `users/{uid}/jobs`.
+- `morning.yml` runs `sync_firestore.py` with `--c-action ignore --drop-skipped` so `C`-fit and Gemini-rejected roles stay out of Firestore while `data/seen_urls.json` still remembers them.
 - `GEMINI_API_KEY` *(optional)*: Enriches non-`C` matches with fit rationale, salary, gaps, and interview questions using the Gemini Interactions API (`GEMINI_MODEL`, default `gemini-helium`).
 - `CANDIDATE_NOTES` *(optional)*: Extra preferences/compensation floor kept private in secrets and passed only at runtime.

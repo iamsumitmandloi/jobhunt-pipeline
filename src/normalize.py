@@ -69,6 +69,15 @@ def is_fit(cfg, job):
     if re.search(r"\bfreshers?\b|0\s*(?:-|–|to)\s*[12]\s*(?:years|yrs)", jd.lower()[:3000]): return False, "junior-jd"
     pay = [int(float(x.replace(",", ""))) for x in re.findall(r"₹\s*([\d,]+(?:\.\d+)?)[^\n₹]{0,25}?(?:-\s*₹\s*[\d,\.]+\s*)?per month", jd)]
     if pay and max(pay) < cfg.get("max_monthly_pay_floor", 0): return False, "low-pay"
+    min_lpa = cfg.get("min_lpa", 0)
+    if min_lpa:
+        lpa_caps = []
+        for a, b in re.findall(r"(\d+(?:\.\d+)?)\s*(?:[-–to]+\s*(\d+(?:\.\d+)?))?\s*(?:lpa|lakhs?\s*(?:per\s*annum|p\.?a\.?))\b", jd, re.I):
+            hi = float(b or a)
+            if 1.0 <= hi <= 200.0:
+                lpa_caps.append(hi)
+        if lpa_caps and max(lpa_caps) < min_lpa:
+            return False, "low-pay-lpa"
     return True, ""
 
 PREFIX = {"Greenhouse": "gh", "Lever": "lv", "Ashby": "ab", "Workable": "wk", "Smartrecruiters": "sr", "SmartRecruiters": "sr",

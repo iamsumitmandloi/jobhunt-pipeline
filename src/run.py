@@ -1,6 +1,6 @@
 """Morning run: fetch boards + ATS feeds, filter, dedupe against tracker export, write data/new_jobs.json.
-Usage: python src/run.py [--tracker data/tracker_export.json] [--no-boards] [--no-ats] [--no-hf]"""
-import json, sys, os, argparse, datetime as dt
+Usage: python src/run.py [--tracker data/tracker_export.json] [--no-boards] [--no-ats] [--no-hf] [--time-budget SEC]"""
+import json, sys, os, time, argparse, datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
 from normalize import build
 from ats import fetch_all, fill_smartrecruiters_jd
@@ -9,7 +9,10 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--tracker", default="data/tracker_export.json")
 ap.add_argument("--no-boards", action="store_true"); ap.add_argument("--no-ats", action="store_true")
 ap.add_argument("--no-hf", action="store_true")
+ap.add_argument("--all-terms", action="store_true")
+ap.add_argument("--time-budget", type=int, default=1080, help="Max fetch wall time in seconds (0 disables)")
 a = ap.parse_args()
+deadline = time.monotonic() + a.time_budget if a.time_budget > 0 else None
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cfg = json.load(open(os.path.join(root, "config.json")))
 companies = json.load(open(os.path.join(root, "companies.json")))
@@ -27,10 +30,10 @@ if not a.no_ats:
     json.dump(companies, open(os.path.join(root, "companies.json"), "w"), indent=1)
 if not a.no_boards:
     from boards import fetch_boards
-    raw += fetch_boards(cfg, log)
+    raw += fetch_boards(cfg, log, deadline=deadline, all_terms=a.all_terms)
 if not a.no_hf:
     from hf_dataset import fetch_hf
-    raw += fetch_hf(cfg, log)
+    raw += fetch_hf(cfg, log, deadline=deadline)
 
 new, skipped = build(cfg, raw, tracker)
 os.makedirs(os.path.join(root, "data"), exist_ok=True)

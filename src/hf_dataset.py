@@ -1,7 +1,7 @@
 """Jobs from the free feder-cr/jobs dataset on Hugging Face (the dataset AIHawk publishes).
 Reads library/manifest.json, downloads only the newest parquet chunks, keeps mobile titles
 in India or remote, and returns them in the same shape as boards.py."""
-import io, re, datetime as dt
+import io, re, time, datetime as dt
 import requests
 import pandas as pd
 
@@ -64,9 +64,12 @@ def build_dir(manifest):
     return f"builds/jobs-{ts:%Y%m%d-%H%M%S}/" if ts else ""
 
 
-def fetch_hf(cfg, log, session=None):
+def fetch_hf(cfg, log, session=None, deadline=None):
     hcfg = cfg.get("hf_dataset", {})
     if not hcfg.get("enabled"):
+        return []
+    if deadline is not None and time.monotonic() >= deadline:
+        log.append("hf_dataset: skipped at time budget")
         return []
     s = session or requests.Session()
     try:
@@ -78,8 +81,12 @@ def fetch_hf(cfg, log, session=None):
     folder = build_dir(manifest)
     jobs = []
     for name in names:
+        if deadline is not None and time.monotonic() >= deadline:
+            log.append("hf_dataset: stopped at time budget")
+            break
+        chunk_timeout = 300 if deadline is None else min(180, max(20, int(deadline - time.monotonic())))
         try:
-            resp = s.get(BASE + folder + name, timeout=300)
+            resp = s.get(BASE + folder + name, timeout=chunk_timeout)
             resp.raise_for_status()
             df = pd.read_parquet(io.BytesIO(resp.content), columns=COLS)
         except Exception as e:

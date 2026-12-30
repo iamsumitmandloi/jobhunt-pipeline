@@ -10,7 +10,7 @@ import html, re, time, json
 import requests
 
 UA = {"User-Agent": "jobhunt-pipeline/1.0 (personal job search)"}
-TIMEOUT = 25
+TIMEOUT = 15
 
 def strip_html(s):
     s = html.unescape(s or "")

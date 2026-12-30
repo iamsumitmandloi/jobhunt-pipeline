@@ -1,10 +1,14 @@
 import json
+import os
 import sys
+import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import MagicMock
+from unittest.mock import MagicMock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+import boards  # noqa: E402
+import normalize  # noqa: E402
 import sync_firestore as sf  # noqa: E402
 
 
@@ -106,6 +110,133 @@ class SyncFirestoreTests(unittest.TestCase):
         self.assertFalse(kwargs["store"])
         self.assertEqual(kwargs["response_format"]["type"], "text")
         self.assertEqual(kwargs["response_format"]["mime_type"], "application/json")
+
+    def test_min_lpa_filter_uses_upper_bound(self):
+        cfg = json.loads((Path(__file__).resolve().parents[1] / "config.json").read_text(encoding="utf-8"))
+        base = {
+            "role": "Senior Flutter Developer",
+            "company": "Acme Fintech",
+            "location": "Bengaluru, India",
+        }
+        ok_low, reason_low = normalize.is_fit(cfg, {**base, "jd": "5 years Flutter Dart. CTC 6-10 LPA."})
+        self.assertFalse(ok_low)
+        self.assertEqual(reason_low, "low-pay-lpa")
+
+        ok_edge, reason_edge = normalize.is_fit(cfg, {**base, "jd": "5 years Flutter Dart. Salary 5-15 LPA."})
+        self.assertTrue(ok_edge, reason_edge)
+
+        ok_plain, reason_plain = normalize.is_fit(cfg, {**base, "jd": "5 years Flutter Dart & Firebase."})
+        self.assertTrue(ok_plain, reason_plain)
+
+    def test_boards_active_terms_and_circuit_breakers(self):
+        cfg = json.loads((Path(__file__).resolve().parents[1] / "config.json").read_text(encoding="utf-8"))
+        filtered = boards.active_search_terms(cfg)
+        self.assertTrue(any("flutter" in t.lower() for t in filtered))
+        self.assertFalse(any(t.lower().startswith(("android", "ios")) for t in filtered))
+        self.assertEqual(boards.active_search_terms(cfg, all_terms=True), cfg["search_terms"])
+
+        log_deadline: list[str] = []
+        calls_deadline: list[dict] = []
+        out_deadline = boards.fetch_boards(
+            cfg,
+            log_deadline,
+            deadline=0,
+            scrape_fn=lambda **kw: calls_deadline.append(kw),
+            sleep_fn=lambda *_: None,
+        )
+        self.assertEqual(out_deadline, [])
+        self.assertEqual(calls_deadline, [])
+        self.assertTrue(any("time budget" in line for line in log_deadline))
+
+        class _FakeEmptyDF:
+            attrs = {"errors": "HTTP 429 rate limited"}
+
+            def __len__(self):
+                return 0
+
+        li_cfg = {
+            **cfg,
+            "search_terms": ["flutter developer", "mobile engineer"],
+            "jobspy": {
+                **cfg["jobspy"],
+                "sites": ["linkedin", "indeed"],
+                "locations": ["Bengaluru", "Remote"],
+            },
+        }
+        log_429: list[str] = []
+        site_calls: list[str] = []
+
+        def fake_scrape(**kw):
+            site = kw["site_name"][0]
+            site_calls.append(site)
+            if site == "linkedin":
+                return _FakeEmptyDF()
+            df = _FakeEmptyDF()
+            df.attrs = {}
+            return df
+
+        out_429 = boards.fetch_boards(li_cfg, log_429, scrape_fn=fake_scrape, sleep_fn=lambda *_: None)
+        self.assertEqual(out_429, [])
+        self.assertEqual(site_calls.count("linkedin"), 3)
+        self.assertGreater(site_calls.count("indeed"), 0)
+        self.assertTrue(any("3 consecutive 429" in line for line in log_429))
+
+    def test_sync_main_drop_skipped_filters_c_and_gemini_rejects(self):
+        payload = {
+            "jobs": {
+                "b-keep": {"role": "Lead Flutter Dev", "company": "FinCo", "fit": "B", "url": "https://example.com/1"},
+                "c-drop": {"role": "Jr Flutter Dev", "company": "SmallCo", "fit": "C", "url": "https://example.com/2"},
+                "b-gem-drop": {"role": "React Native Dev", "company": "OtherCo", "fit": "B", "url": "https://example.com/3"},
+            }
+        }
+        mock_fs = MagicMock()
+        mock_fs.collection.return_value.document.return_value.collection.return_value.stream.return_value = []
+        mock_fs.collection.return_value.document.return_value.collection.return_value.document.return_value.get.return_value = MagicMock(exists=False)
+        captured_ops: list[tuple[str, dict]] = []
+
+        def fake_commit(_client, ops):
+            for doc_ref, data in ops:
+                captured_ops.append((doc_ref, data))
+            return len(ops)
+
+        def fake_enrich(raw, *_args, **_kwargs):
+            if raw["company"] == "OtherCo":
+                return {
+                    "fit": "C",
+                    "salary": "8 LPA",
+                    "match": "",
+                    "gaps": "No Flutter",
+                    "interviewQs": [],
+                    "skip": True,
+                    "skipReason": "Low pay 8 LPA and non-Flutter",
+                }
+            return {
+                "fit": "A",
+                "salary": "30 LPA",
+                "match": "Strong match",
+                "gaps": "",
+                "interviewQs": ["How do isolates work?"],
+                "skip": False,
+                "skipReason": "",
+            }
+
+        with tempfile.TemporaryDirectory() as td:
+            inp = Path(td) / "new_jobs.json"
+            inp.write_text(json.dumps(payload), encoding="utf-8")
+            with patch.dict(
+                os.environ,
+                {"FIREBASE_UID": "uid-1", "GEMINI_API_KEY": "k-1", "FIRESTORE_EMULATOR_HOST": "127.0.0.1:8080"},
+                clear=False,
+            ), \
+                 patch.object(sf, "init_firestore_client", return_value=mock_fs), \
+                 patch.object(sf, "commit_batches", side_effect=fake_commit), \
+                 patch.object(sf, "enrich_with_gemini", side_effect=fake_enrich):
+                rc = sf.main(["--push", "--input", str(inp), "--c-action", "ignore", "--drop-skipped"])
+
+        self.assertEqual(rc, 0)
+        self.assertEqual(len(captured_ops), 1)
+        self.assertEqual(captured_ops[0][1]["company"], "FinCo")
+        self.assertEqual(captured_ops[0][1]["status"], "shortlisted")
 
 
 if __name__ == "__main__":

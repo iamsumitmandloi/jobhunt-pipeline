@@ -327,6 +327,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--push", action="store_true", help="Push new_jobs.json into Firestore users/{uid}/jobs")
     ap.add_argument("--input", default="data/new_jobs.json", help="Path to new_jobs.json")
     ap.add_argument("--c-action", choices=["skip", "ignore", "shortlist"], default="skip", help="How to handle C-fit jobs")
+    ap.add_argument("--drop-skipped", action="store_true", help="Do not write skipped jobs (e.g. Gemini-rejected or C-fit) to Firestore")
     ap.add_argument("--max-enrich", type=int, default=25, help="Max non-C new jobs per run to enrich with Gemini")
     ap.add_argument("--dry-run", action="store_true", help="Preview counts without writing to Firestore")
     args = ap.parse_args(argv)
@@ -377,6 +378,7 @@ def main(argv: list[str] | None = None) -> int:
         enriched_count = 0
         shortlisted_count = 0
         skipped_count = 0
+        dropped_count = 0
 
         for jid, raw in candidates:
             enriched = None
@@ -387,7 +389,8 @@ def main(argv: list[str] | None = None) -> int:
                     enriched_count += 1
 
             merged, action = apply_enrichment(raw, enriched, c_action=args.c_action)
-            if action == "ignore":
+            if action == "ignore" or (args.drop_skipped and action == "skipped"):
+                dropped_count += 1
                 continue
 
             doc_data = sanitize_job_doc(merged, action)
@@ -397,7 +400,10 @@ def main(argv: list[str] | None = None) -> int:
             else:
                 shortlisted_count += 1
 
-        print(f"Prepared Firestore writes: {shortlisted_count} shortlisted, {skipped_count} skipped ({enriched_count} Gemini-enriched)")
+        print(
+            f"Prepared Firestore writes: {shortlisted_count} shortlisted, {skipped_count} skipped, "
+            f"{dropped_count} dropped ({enriched_count} Gemini-enriched)"
+        )
         if not args.dry_run and ops:
             written = commit_batches(fs_client, ops)
             print(f"Committed {written} new jobs to Firestore users/{uid}/jobs")
