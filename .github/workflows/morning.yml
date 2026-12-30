@@ -17,8 +17,29 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install python-jobspy requests pandas pyarrow
-      - run: python src/run.py
+      - run: pip install python-jobspy requests pandas pyarrow firebase-admin "google-genai>=3.8.0"
+      - name: Run unit tests
+        run: python -m unittest discover -s tests
+      - name: Export seen jobs from Firestore (kept outside repo)
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_UID: ${{ secrets.FIREBASE_UID || vars.FIREBASE_UID }}
+          FIREBASE_USER_EMAIL: ${{ secrets.FIREBASE_USER_EMAIL || vars.FIREBASE_USER_EMAIL }}
+        run: python src/sync_firestore.py --export-seen /tmp/tracker_export.json
+      - name: Run morning job fetch
+        run: python src/run.py --tracker /tmp/tracker_export.json
+      - name: Push new matches to Flutter Job Hunt Firestore
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_UID: ${{ secrets.FIREBASE_UID || vars.FIREBASE_UID }}
+          FIREBASE_USER_EMAIL: ${{ secrets.FIREBASE_USER_EMAIL || vars.FIREBASE_USER_EMAIL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-helium' }}
+          CANDIDATE_NOTES: ${{ secrets.CANDIDATE_NOTES }}
+        run: python src/sync_firestore.py --push --input data/new_jobs.json --c-action skip --max-enrich 25
+      - name: Remove temp export before git commit
+        if: always()
+        run: rm -f /tmp/tracker_export.json
       - name: Commit results
         run: |
           git config user.name "jobhunt-bot"; git config user.email "jobhunt-bot@users.noreply.github.com"

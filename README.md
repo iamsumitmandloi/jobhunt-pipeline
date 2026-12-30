@@ -23,6 +23,14 @@ Append `{"slug": "<board name>", "src": "seen"}` under its ATS in `companies.jso
 
 ## Run locally
 ```
-pip install python-jobspy requests pandas pyarrow
+pip install python-jobspy requests pandas pyarrow firebase-admin google-genai
 python src/run.py            # add --no-boards or --no-ats to skip a part
+python -m unittest discover -s tests
 ```
+
+## Optional: Auto-push new jobs to Firebase Firestore
+If you connect a Firebase project (such as Flutter Job Hunt), add these **GitHub Repository Secrets** (the workflow safely skips Firestore push when absent):
+- `FIREBASE_SERVICE_ACCOUNT`: Firebase Admin service-account JSON.
+- `FIREBASE_UID` (or `FIREBASE_USER_EMAIL`): Target user UID under `users/{uid}/jobs`.
+- `GEMINI_API_KEY` *(optional)*: Enriches non-`C` matches with fit rationale, salary, gaps, and interview questions using the Gemini Interactions API (`GEMINI_MODEL`, default `gemini-helium`).
+- `CANDIDATE_NOTES` *(optional)*: Extra preferences/compensation floor kept private in secrets and passed only at runtime.
