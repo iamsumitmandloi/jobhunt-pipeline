@@ -111,3 +111,19 @@ def build(cfg, raw, tracker, today=None):
         pid, doc = to_doc(cfg, j, today)
         new[pid] = doc
     return new, skipped
+
+
+def merge_recent_jobs(old_payload, new_jobs, today=None, keep_days=14):
+    """Merge new jobs into a rolling keep_days archive so multi-day/weekly reviews don't lose past days."""
+    today = today or dt.date.today().isoformat()
+    cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=max(1, keep_days) - 1)).isoformat()
+    old_jobs = old_payload.get("jobs") if isinstance(old_payload, dict) else {}
+    combined = {}
+    for src in (old_jobs if isinstance(old_jobs, dict) else {}), (new_jobs or {}):
+        for pid, job in src.items():
+            if not isinstance(job, dict):
+                continue
+            added = str(job.get("added") or today)[:10]
+            if re.match(r"^\d{4}-\d{2}-\d{2}$", added) and added >= cutoff:
+                combined[pid] = job
+    return {"date": today, "window_days": keep_days, "new_count": len(combined), "jobs": combined}

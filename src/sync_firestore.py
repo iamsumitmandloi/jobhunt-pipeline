@@ -328,6 +328,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--input", default="data/new_jobs.json", help="Path to new_jobs.json")
     ap.add_argument("--c-action", choices=["skip", "ignore", "shortlist"], default="skip", help="How to handle C-fit jobs")
     ap.add_argument("--drop-skipped", action="store_true", help="Do not write skipped jobs (e.g. Gemini-rejected or C-fit) to Firestore")
+    ap.add_argument("--jobs-only", action="store_true", help="Push job + JD only (skip Gemini enrichment and clear mustHave/goodToHave/interviewQs/match/gaps)")
     ap.add_argument("--max-enrich", type=int, default=25, help="Max non-C new jobs per run to enrich with Gemini")
     ap.add_argument("--dry-run", action="store_true", help="Preview counts without writing to Firestore")
     args = ap.parse_args(argv)
@@ -365,7 +366,7 @@ def main(argv: list[str] | None = None) -> int:
         if not candidates:
             return 0
 
-        gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+        gemini_key = "" if args.jobs_only else os.environ.get("GEMINI_API_KEY", "").strip()
         gemini_model = os.environ.get("GEMINI_MODEL", "gemini-helium").strip() or "gemini-helium"
         candidate_summary = ""
         if gemini_key:
@@ -392,6 +393,15 @@ def main(argv: list[str] | None = None) -> int:
             if action == "ignore" or (args.drop_skipped and action == "skipped"):
                 dropped_count += 1
                 continue
+            if args.jobs_only:
+                merged = {
+                    **merged,
+                    "mustHave": [],
+                    "goodToHave": [],
+                    "interviewQs": [],
+                    "match": "",
+                    "gaps": "",
+                }
 
             doc_data = sanitize_job_doc(merged, action)
             ops.append((jobs_col.document(jid), doc_data))

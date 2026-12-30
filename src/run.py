@@ -2,7 +2,7 @@
 Usage: python src/run.py [--tracker data/tracker_export.json] [--no-boards] [--no-ats] [--no-hf] [--time-budget SEC]"""
 import json, sys, os, time, argparse, datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
-from normalize import build
+from normalize import build, merge_recent_jobs
 from ats import fetch_all, fill_smartrecruiters_jd
 
 ap = argparse.ArgumentParser()
@@ -51,6 +51,15 @@ if os.path.exists(out_path):
         raw_total += old.get("raw_count", 0)
         runs += old.get("runs", 1)
 json.dump({"date": today, "runs": runs, "raw_count": raw_total, "new_count": len(merged), "jobs": merged}, open(out_path, "w"), indent=1)
+recent_path = os.path.join(root, "data", "recent_jobs.json")
+recent_old = {}
+if os.path.exists(recent_path):
+    try:
+        recent_old = json.load(open(recent_path))
+    except ValueError:
+        recent_old = {}
+recent_payload = merge_recent_jobs(recent_old, merged, today=today, keep_days=14)
+json.dump(recent_payload, open(recent_path, "w"), indent=1)
 json.dump(sorted(set(seen_prev) | {d["url"] for d in new.values()}), open(prev, "w"))
 open(os.path.join(root, "data", "run_log.txt"), "w").write("\n".join(log + [f"raw={len(raw)} new={len(new)} skipped={len(skipped)}"]))
 print(f"raw={len(raw)} new={len(new)} skipped={len(skipped)} today_total={len(merged)} runs={runs}")

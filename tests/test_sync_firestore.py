@@ -238,6 +238,79 @@ class SyncFirestoreTests(unittest.TestCase):
         self.assertEqual(captured_ops[0][1]["company"], "FinCo")
         self.assertEqual(captured_ops[0][1]["status"], "shortlisted")
 
+    def test_merge_recent_jobs_keeps_rolling_14_day_window(self):
+        old_payload = {
+            "jobs": {
+                "old-1": {"added": "2026-12-10", "company": "TooOld", "role": "Flutter"},
+                "recent-1": {"added": "2026-12-20", "company": "YesterdayCo", "role": "Senior Flutter"},
+                "overlap": {"added": "2026-12-29", "company": "FirstCo", "role": "Flutter"},
+            }
+        }
+        today_jobs = {
+            "overlap": {"added": "2026-12-30", "company": "FirstCo", "role": "Flutter", "fit": "A"},
+            "fresh-1": {"added": "2026-12-30", "company": "FreshCo", "role": "Lead Flutter"},
+        }
+        out = normalize.merge_recent_jobs(old_payload, today_jobs, today="2026-12-30", keep_days=14)
+        self.assertEqual(out["date"], "2026-12-30")
+        self.assertEqual(out["window_days"], 14)
+        self.assertEqual(out["new_count"], 3)
+        self.assertNotIn("old-1", out["jobs"])
+        self.assertIn("recent-1", out["jobs"])
+        self.assertIn("fresh-1", out["jobs"])
+        self.assertEqual(out["jobs"]["overlap"]["added"], "2026-12-30")
+
+    def test_sync_main_jobs_only_strips_topics_and_gemini(self):
+        payload = {
+            "jobs": {
+                "b-keep": {
+                    "role": "Lead Flutter Dev",
+                    "company": "FinCo",
+                    "fit": "B",
+                    "url": "https://example.com/1",
+                    "jd": "Build high-throughput Flutter apps.",
+                    "mustHave": ["Flutter", "SomeNewNoiseTag"],
+                    "goodToHave": ["GraphQL"],
+                    "interviewQs": ["Shitty question?"],
+                    "match": "Old match",
+                    "gaps": "Old gaps",
+                },
+                "c-drop": {"role": "Jr Dev", "company": "SmallCo", "fit": "C", "url": "https://example.com/2"},
+            }
+        }
+        mock_fs = MagicMock()
+        mock_fs.collection.return_value.document.return_value.collection.return_value.stream.return_value = []
+        captured_ops: list[tuple[str, dict]] = []
+
+        def fake_commit(_client, ops):
+            for doc_ref, data in ops:
+                captured_ops.append((doc_ref, data))
+            return len(ops)
+
+        with tempfile.TemporaryDirectory() as td:
+            inp = Path(td) / "recent_jobs.json"
+            inp.write_text(json.dumps(payload), encoding="utf-8")
+            with patch.dict(
+                os.environ,
+                {"FIREBASE_UID": "uid-1", "GEMINI_API_KEY": "k-1", "FIRESTORE_EMULATOR_HOST": "127.0.0.1:8080"},
+                clear=False,
+            ), \
+                 patch.object(sf, "init_firestore_client", return_value=mock_fs), \
+                 patch.object(sf, "commit_batches", side_effect=fake_commit), \
+                 patch.object(sf, "enrich_with_gemini") as mock_enrich:
+                rc = sf.main(["--push", "--input", str(inp), "--c-action", "ignore", "--drop-skipped", "--jobs-only"])
+
+        self.assertEqual(rc, 0)
+        mock_enrich.assert_not_called()
+        self.assertEqual(len(captured_ops), 1)
+        doc = captured_ops[0][1]
+        self.assertEqual(doc["company"], "FinCo")
+        self.assertIn("Build high-throughput Flutter apps.", doc["jd"])
+        self.assertEqual(doc["mustHave"], [])
+        self.assertEqual(doc["goodToHave"], [])
+        self.assertNotIn("interviewQs", doc)
+        self.assertNotIn("match", doc)
+        self.assertNotIn("gaps", doc)
+
 
 if __name__ == "__main__":
     unittest.main()
