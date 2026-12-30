@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "window_days": 14,
- "new_count": 24,
+ "new_count": 25,
  "jobs": {
   "in-243b0f0118": {
    "added": "2026-12-29",
@@ -520,6 +520,37 @@
    "goodToHave": [],
    "source": "Auto: Naukri",
    "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-30. Posted: 2026-12-30."
+  },
+  "li-de90ffb1bc": {
+   "added": "2026-12-30",
+   "company": "Dhyati",
+   "role": "Full Stack Integration Engineer (MarTech, Tracking & mobile app SDKS)",
+   "url": "https://www.linkedin.com/jobs/view/4506293698",
+   "location": "Bengaluru, Karnataka, India",
+   "workplace": "remote",
+   "roleType": "mobile",
+   "fit": "B",
+   "exp": "5+ yrs",
+   "jd": "**Company Description**\n\nDhyati is a boutique technology consulting firm focused on helping businesses shape their technology strategy, design detailed technology blueprints, and implement robust system and software solutions. With a global presence across India, Canada, and the United States (California), Dhyati partners with organizations navigating complex technology landscapes and scaling challenges. The company emphasizes a mindful, perceptive approach to technology that drives innovation and sustainable growth. Dhyati is committed to building scalable, reliable, and future-ready systems that align closely with client vision and business objectives.\n\n**[Location, Bangalore / Remote] \u00b7 Full-time**\n\n**About the role**\n\nWe're hiring one strong, broad-minded engineer to own integrations, client-side development and mobile tracking for a fast-growing enterprise MarTech platform. This isn't a narrow iOS or Android role. We want someone who understands the whole system, takes ownership, and uses AI to extend what they can build and ship.\n\nYou'll work directly with clients, vendors and a US-based team, and you'll be trusted to drive delivery without constant direction.\n\n**What you'll do**\n\n* Build and maintain integrations with ad, analytics and marketing platforms: destinations, vendor connections and ongoing platform upkeep (about 75% of your time).\n* Work on the company's web and mobile SDKs, including enterprise customer deployments (about 25%, and the split can shift month to month).\n* Implement and configure web tracking through tag management systems, pixels and client-side code.\n* Deploy mobile tracking and SDK integrations for enterprise customers, and troubleshoot issues with clients and vendors.\n* Use AI tools actively in design, coding, testing and debugging, with tests, checks and tooling around everything AI produces.\n* Take a product-minded view of the work: understand the wider system, spot gaps and propose fixes.\n\n**What you bring**\n\n* 5+ years of relevant engineering experience, with strong fundamentals and systems thinking.\n* Strong full stack web development skills (React or Angular, Node.js) alongside tracking and SDK experience.\n* Hands-on experience with tag management systems such as Adobe Launch, Tealium and Google Tag Manager, ideally across multiple vendors.\n* Strong client-side development and configuration skills, including pixel-based tracking.\n* Experience deploying mobile tracking and working with SDK integrations for enterprise customers.\n* General knowledge of advertising platforms and how conversion and event data flows into them.\n* A working understanding of both integration engineering and SDK work, with deeper expertise in at least one.\n* Active, practical adoption of AI in your engineering work, beyond basic code generation.\n* Excellent spoken and written English for daily work with clients, vendors and US colleagues.\n* Ownership: you drive work to completion independently.\n\n**Technology skillset\n*Web and full stack development***\n\n* Modern front-end frameworks: React (preferred), Angular and/or Vue, with solid HTML, CSS, JavaScript and TypeScript\n* Node.js for back-end and API work, plus REST and GraphQL APIs\n* Browser internals: DOM, events, cookies, local storage, CORS, performance and page-load impact of third-party scripts\n* Build and package tooling such as npm, Webpack or Vite\n* *Web tracking and tag management*\n  Pixel-based tracking: implementing and debugging JavaScript pixels, image (1x1) pixels, and server-side or Conversions API equivalents for ad and analytics platforms\n* Adobe Launch, Tealium (iQ and EventStream) and Google Tag Manager, including data layers, rules, custom tags and server-side tagging\n* Consent and privacy tooling (CMPs), first-party cookie handling and browser tracking restrictions such as ITP\n* Debugging with browser dev tools, network inspection and tag-debugging extensions\n* *Mobile tracking and SDKs*\n  Integrating and configuring mobile SDKs on iOS (Swift, Objective-C) and Android (Kotlin, Java), with a working understanding of at least one platform\n* Mobile attribution and analytics tools such as AppsFlyer, Adjust, Branch, Firebase and Adobe Mobile\n* SDK packaging and delivery: CocoaPods, Swift Package Manager, Maven and Gradle, versioning and release notes\n* React Native or Flutter experience is a plus\n* *Integrations and backend*\n  Building destination and vendor integrations over REST APIs, webhooks and batch or streaming pipelines, with OAuth and API key authentication\n* A backend language such as Go, Node.js, Python or Java\n* JSON, data schemas and event-spec design; debugging data loss, duplication and mismatches between systems\n* *Advertising and MarTech platforms*\n  Google Ads, Meta (including Conversions API), TikTok, LinkedIn, Snapchat and Pinterest conversion and event tracking\n* Analytics and customer data platforms such as GA4, Adobe Analytics, Segment and mParticle\n* *Engineering practices and AI*\n  Git, CI/CD, automated testing and monitoring, applied to AI-generated code as well as hand-written code\n* Hands-on use of AI coding assistants (such as Claude Code, Cursor or Copilot), with guardrails like tests, linting and review gates\n\n**Nice to have**\n\n* Enterprise tracking and MarTech experience.\n* Experience building or delivering enterprise-grade SDKs in MarTech or an adjacent domain. We value proven domain expertise more than years spent on SDKs specifically.\n\n**Why join**\n\n* One broad role with real ownership across integrations, web and mobile.\n* A team that is actively rethinking how engineering is done with AI.\n* Direct exposure to enterprise clients and a US engineering team.",
+   "mustHave": [
+    "Node.js"
+   ],
+   "goodToHave": [
+    "Flutter",
+    "Kotlin",
+    "Java",
+    "Swift",
+    "Objective-C",
+    "React Native",
+    "Firebase",
+    "REST",
+    "GraphQL",
+    "CI/CD"
+   ],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
    "status": "shortlisted",
    "notes": "Found by the morning pipeline 2026-12-30. Posted: 2026-12-30."
   }
