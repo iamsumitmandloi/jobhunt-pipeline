@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "window_days": 14,
- "new_count": 25,
+ "new_count": 27,
  "jobs": {
   "in-243b0f0118": {
    "added": "2026-12-29",
@@ -553,6 +553,42 @@
    "applyType": "Linkedin",
    "status": "shortlisted",
    "notes": "Found by the morning pipeline 2026-12-30. Posted: 2026-12-30."
+  },
+  "nk-20c95e8731": {
+   "added": "2026-12-31",
+   "company": "Moxieit Digital",
+   "role": "Flutter Developer",
+   "url": "https://www.naukri.com/job-listings-flutter-developer-moxieit-digital-hyderabad-5-to-10-years-301226926147",
+   "location": "Hyderabad, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Naukri",
+   "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-30."
+  },
+  "nk-103f5a454f": {
+   "added": "2026-12-31",
+   "company": "Desk Nine",
+   "role": "Flutter Developer",
+   "url": "https://www.naukri.com/job-listings-flutter-developer-desk-nine-bengaluru-2-to-3-years-311226010560",
+   "location": "Bengaluru, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Naukri",
+   "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-31."
   }
  }
 }
