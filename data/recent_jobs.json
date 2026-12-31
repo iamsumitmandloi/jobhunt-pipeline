@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "window_days": 14,
- "new_count": 30,
+ "new_count": 31,
  "jobs": {
   "in-243b0f0118": {
    "added": "2026-12-29",
@@ -643,6 +643,28 @@
    "applyType": "Naukri",
    "status": "shortlisted",
    "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-30."
+  },
+  "ib-531d489c05": {
+   "added": "2026-12-31",
+   "company": "Devsig Technologies",
+   "role": "Senior Flutter / Android Developer",
+   "url": "https://devsig.com/careers.html",
+   "location": "India",
+   "workplace": "remote",
+   "roleType": "flutter",
+   "fit": "A",
+   "exp": "3+ yrs",
+   "jd": "3+ years Flutter and native Kotlin. Platform channels preferred. DEV-ENG-FLUTTER.",
+   "mustHave": [
+    "Flutter",
+    "Kotlin",
+    "Platform channels"
+   ],
+   "goodToHave": [],
+   "source": "Auto: Inbox",
+   "applyType": "Inbox",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-24."
   }
  }
 }
