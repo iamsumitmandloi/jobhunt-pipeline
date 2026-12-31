@@ -19,20 +19,20 @@ greenhouse/growwreferrals: 1
 greenhouse/groww: 9
 greenhouse/capco: 659
 greenhouse/talkdesk2: 42
-greenhouse/razorpaysoftwareprivatelimited: 18
+greenhouse/razorpaysoftwareprivatelimited: 16
 greenhouse/databricks: 684
 lever/cred: 12
-lever/jobgether: 961
+lever/jobgether: 1110
 lever/smart-working-solutions: 8
 lever/weekdayworks: 60
 lever/xagroup: 404
 lever/meesho: 61
 lever/zeta: 31
-lever/paytm: 187
+lever/paytm: 188
 ashby/FlutterFlow: 3
 ashby/supabase: 76
 ashby/ramp: 175
-workable/weekday-1: 856
+workable/weekday-1: 867
 workable/netguru: 24
 workable/youtrip: 64
 smartrecruiters/Attain1: 1
@@ -50,12 +50,12 @@ indeed 'senior flutter' Bengaluru: 0
 indeed 'senior flutter' Pune: 0
 indeed 'senior flutter' Hyderabad: 0
 indeed 'senior flutter' Remote: 0
-indeed 'flutter engineer' India: 0
+indeed 'flutter engineer' India: 1
 indeed 'flutter engineer' Mumbai: 0
 indeed 'flutter engineer' Bengaluru: 0
 indeed 'flutter engineer' Pune: 0
 indeed 'flutter engineer' Hyderabad: 0
-indeed 'flutter engineer' Remote: 0
+indeed 'flutter engineer' Remote: 1
 indeed 'mobile developer' India: 8
 indeed 'mobile developer' Mumbai: 1
 indeed 'mobile developer' Bengaluru: 0
@@ -66,39 +66,40 @@ indeed 'mobile engineer' India: 34
 indeed 'mobile engineer' Mumbai: 1
 indeed 'mobile engineer' Bengaluru: 6
 indeed 'mobile engineer' Pune: 4
-indeed 'mobile engineer' Hyderabad: 8
-indeed 'mobile engineer' Remote: 2
-linkedin 'flutter developer' India: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter developer' Mumbai: 3
-linkedin 'flutter developer' Bengaluru: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+indeed 'mobile engineer' Hyderabad: 7
+indeed 'mobile engineer' Remote: 3
+linkedin 'flutter developer' India: 40 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter developer' Mumbai: 2
+linkedin 'flutter developer' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin 'flutter developer' Pune: 3
-linkedin 'flutter developer' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter developer' Remote: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'senior flutter' India: 20 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter developer' Hyderabad: 2
+linkedin 'flutter developer' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'senior flutter' India: 40 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'senior flutter' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin: stopped remaining queries after 3 consecutive 429 rate-limits
-naukri 'flutter developer' India: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'flutter developer' Mumbai: 5
-naukri 'flutter developer' Bengaluru: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'flutter developer' Pune: 3
-naukri 'flutter developer' Hyderabad: 15
-naukri 'senior flutter' India: 20 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
+naukri 'flutter developer' India: 53
+naukri 'flutter developer' Mumbai: 7
+naukri 'flutter developer' Bengaluru: 15
+naukri 'flutter developer' Pune: 4
+naukri 'flutter developer' Hyderabad: 18
+naukri 'senior flutter' India: 60
 naukri 'senior flutter' Mumbai: 60
-naukri 'senior flutter' Bengaluru: 20 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'senior flutter' Pune: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'senior flutter' Hyderabad: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'flutter engineer' India: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'flutter engineer' Mumbai: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'flutter engineer' Bengaluru: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
+naukri 'senior flutter' Bengaluru: 60
+naukri 'senior flutter' Pune: 60
+naukri 'senior flutter' Hyderabad: 60
+naukri 'flutter engineer' India: 0
+naukri 'flutter engineer' Mumbai: 0
+naukri 'flutter engineer' Bengaluru: 0
 naukri 'flutter engineer' Pune: 0
 naukri 'flutter engineer' Hyderabad: 0
-naukri 'mobile developer' India: 19 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'mobile developer' Mumbai: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'mobile developer' Bengaluru: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'mobile developer' Pune: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'mobile developer' Hyderabad: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'mobile engineer' India: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'mobile engineer' Mumbai: 4
-naukri 'mobile engineer' Bengaluru: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'mobile engineer' Pune: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-naukri 'mobile engineer' Hyderabad: 0 errors={'naukri': 'response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)'}
-raw=4399 new=2 skipped=4396
+naukri 'mobile developer' India: 60
+naukri 'mobile developer' Mumbai: 9
+naukri 'mobile developer' Bengaluru: 60
+naukri 'mobile developer' Pune: 11
+naukri 'mobile developer' Hyderabad: 34
+naukri 'mobile engineer' India: 51
+naukri 'mobile engineer' Mumbai: 6
+naukri 'mobile engineer' Bengaluru: 21
+naukri 'mobile engineer' Pune: 2
+naukri 'mobile engineer' Hyderabad: 18
+raw=4850 new=3 skipped=4847

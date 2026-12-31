@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "window_days": 14,
- "new_count": 27,
+ "new_count": 30,
  "jobs": {
   "in-243b0f0118": {
    "added": "2026-12-29",
@@ -589,6 +589,60 @@
    "applyType": "Naukri",
    "status": "shortlisted",
    "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-31."
+  },
+  "nk-9b9b55e71a": {
+   "added": "2026-12-31",
+   "company": "Grm Academy And Consultant",
+   "role": "Flutter Developer",
+   "url": "https://www.naukri.com/job-listings-flutter-developer-grm-academy-and-consultant-chennai-5-to-8-years-311226009240",
+   "location": "Chennai, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Naukri",
+   "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-31."
+  },
+  "nk-fbed5030a3": {
+   "added": "2026-12-31",
+   "company": "Jay Management Consultancy",
+   "role": "Flutter Mobile Developer Android & iOS - Vadodara  based Techies ONLY",
+   "url": "https://www.naukri.com/job-listings-flutter-mobile-developer-android-ios-vadodara-based-techies-only-jay-management-consultancy-vadodara-2-to-4-years-301226027966",
+   "location": "Vadodara, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Naukri",
+   "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-30."
+  },
+  "nk-38ed30a114": {
+   "added": "2026-12-31",
+   "company": "Moxieit Digital",
+   "role": "Flutter Developer",
+   "url": "https://www.naukri.com/job-listings-flutter-developer-moxieit-digital-hyderabad-5-to-10-years-301226926132",
+   "location": "Hyderabad, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Naukri",
+   "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-30."
   }
  }
 }
