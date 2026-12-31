@@ -9,6 +9,9 @@ on:
     paths: ["src/**", "config.json", ".github/workflows/**"]
 permissions:
   contents: write
+concurrency:
+  group: data-write
+  cancel-in-progress: false
 jobs:
   fetch:
     runs-on: ubuntu-latest

@@ -8,6 +8,7 @@ Runs every morning at 05:45 IST in GitHub Actions and writes `data/new_jobs.json
 - [JobSpy](https://github.com/speedyapply/JobSpy) (MIT): Indeed, LinkedIn public guest listings (no login), Naukri.
 - Company career sites via public ATS feeds listed in `companies.json`: Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee.
 - The free [feder-cr/jobs](https://huggingface.co/datasets/feder-cr/jobs) dataset on Hugging Face (newest chunks only). Turn off with `hf_dataset.enabled: false` or `--no-hf`.
+- GitHub Inbox (`inbox/*.json`, e.g. [`inbox/flutter_leads.json`](inbox/flutter_leads.json)): Path A curated Flutter leads pushed via GitHub commits/PRs (`.github/workflows/inbox-ingest.yml` ingests within seconds and feeds `data/new_jobs.json` + `data/recent_jobs.json` cleanly).
 
 `require_keyword` in `config.json` keeps only jobs whose title or description mentions Flutter. Set it to `""` to include native-only roles.
 

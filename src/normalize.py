@@ -81,7 +81,7 @@ def is_fit(cfg, job):
     return True, ""
 
 PREFIX = {"Greenhouse": "gh", "Lever": "lv", "Ashby": "ab", "Workable": "wk", "Smartrecruiters": "sr", "SmartRecruiters": "sr",
-          "Recruitee": "rc", "Indeed": "in", "Linkedin": "li", "Naukri": "nk", "Glassdoor": "gd", "Bayt": "by", "HFJobs": "hf"}
+          "Recruitee": "rc", "Indeed": "in", "Linkedin": "li", "Naukri": "nk", "Glassdoor": "gd", "Bayt": "by", "HFJobs": "hf", "Inbox": "ib"}
 
 def to_doc(cfg, job, today):
     rt = role_type(job["role"], job.get("jd"))

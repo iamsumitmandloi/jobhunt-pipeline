@@ -1,0 +1,29 @@
+name: inbox-flutter-ingest
+on:
+  push:
+    branches: [main]
+    paths: ["inbox/*.json"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: data-write
+  cancel-in-progress: false
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Run unit tests
+        run: python -m unittest discover -s tests
+      - name: Ingest inbox Flutter leads into data feeds
+        run: python src/run.py --no-boards --no-ats --no-hf
+      - name: Commit updated data feeds
+        run: |
+          git config user.name "jobhunt-bot"; git config user.email "jobhunt-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Ingest Flutter inbox $(date -u +%F)" || echo "nothing new"
+          git push
