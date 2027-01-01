@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "window_days": 14,
- "new_count": 37,
+ "new_count": 38,
  "jobs": {
   "in-243b0f0118": {
    "added": "2026-12-29",
@@ -762,6 +762,24 @@
    "role": "Mobile App Developer (Flutter)",
    "url": "https://suktha.com/careers/",
    "location": "Bengaluru, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Naukri",
+   "applyType": "Naukri",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2027-01-01. Posted: 2026-12-31."
+  },
+  "nk-3522a94831": {
+   "added": "2027-01-01",
+   "company": "Forward Eye Technologies",
+   "role": "iOS Developer - Flutter/SWIFT",
+   "url": "https://www.naukri.com/job-listings-ios-developer-flutter-swift-forward-eye-technologies-pune-3-to-8-years-311226918589",
+   "location": "Pune, India",
    "workplace": "onsite",
    "roleType": "flutter",
    "fit": "C",

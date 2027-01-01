@@ -32,7 +32,7 @@ lever/paytm: 189
 ashby/FlutterFlow: 3
 ashby/supabase: 76
 ashby/ramp: 175
-workable/weekday-1: 861
+workable/weekday-1: 882
 workable/netguru: 24
 workable/youtrip: 64
 smartrecruiters/Attain1: 1
@@ -69,8 +69,18 @@ indeed 'mobile engineer' Pune: 6
 indeed 'mobile engineer' Hyderabad: 6
 indeed 'mobile engineer' Remote: 3
 linkedin 'flutter developer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter developer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
-linkedin 'flutter developer' Bengaluru: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter developer' Mumbai: 3
+linkedin 'flutter developer' Bengaluru: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter developer' Pune: 8
+linkedin 'flutter developer' Hyderabad: 8
+linkedin 'flutter developer' Remote: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'senior flutter' India: 39 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'senior flutter' Mumbai: 1
+linkedin 'senior flutter' Bengaluru: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'senior flutter' Pune: 8
+linkedin 'senior flutter' Hyderabad: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'senior flutter' Remote: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter engineer' India: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
 linkedin: stopped remaining queries after 3 consecutive 429 rate-limits
 naukri 'flutter developer' India: 60
 naukri 'flutter developer' Mumbai: 9
@@ -98,4 +108,4 @@ naukri 'mobile engineer' Bengaluru: 30
 naukri 'mobile engineer' Pune: 9
 naukri 'mobile engineer' Hyderabad: 16
 inbox/flutter_leads.json: 1/1 Flutter leads
-raw=4735 new=6 skipped=4728
+raw=4810 new=1 skipped=4809
