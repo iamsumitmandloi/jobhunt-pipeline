@@ -1,15 +1,33 @@
 {
- "date": "2026-12-31",
- "runs": 3,
- "raw_count": 9250,
+ "date": "2027-01-01",
+ "runs": 1,
+ "raw_count": 4735,
  "new_count": 6,
  "jobs": {
-  "nk-20c95e8731": {
-   "added": "2026-12-31",
-   "company": "Moxieit Digital",
+  "li-6a5bd239e5": {
+   "added": "2027-01-01",
+   "company": "Extreme Networks",
+   "role": "Full Stack Developer- GoLang + Flutter | Frontend & Backend Development",
+   "url": "https://www.linkedin.com/jobs/view/4482511380",
+   "location": "Bengaluru, Karnataka, India",
+   "workplace": "onsite",
+   "roleType": "flutter",
+   "fit": "C",
+   "exp": "",
+   "jd": "",
+   "mustHave": [],
+   "goodToHave": [],
+   "source": "Auto: Linkedin",
+   "applyType": "Linkedin",
+   "status": "shortlisted",
+   "notes": "Found by the morning pipeline 2027-01-01. Posted: 2026-12-31."
+  },
+  "nk-24383b73f9": {
+   "added": "2027-01-01",
+   "company": "Clover Infotech",
    "role": "Flutter Developer",
-   "url": "https://www.naukri.com/job-listings-flutter-developer-moxieit-digital-hyderabad-5-to-10-years-301226926147",
-   "location": "Hyderabad, India",
+   "url": "https://www.naukri.com/job-listings-flutter-developer-clover-infotech-bangalore-rural-bengaluru-4-to-9-years-311226024767",
+   "location": "Bangalore Rural, Bengaluru, India",
    "workplace": "onsite",
    "roleType": "flutter",
    "fit": "C",
@@ -20,14 +38,14 @@
    "source": "Auto: Naukri",
    "applyType": "Naukri",
    "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-30."
+   "notes": "Found by the morning pipeline 2027-01-01. Posted: 2026-12-31."
   },
-  "nk-103f5a454f": {
-   "added": "2026-12-31",
-   "company": "Desk Nine",
-   "role": "Flutter Developer",
-   "url": "https://www.naukri.com/job-listings-flutter-developer-desk-nine-bengaluru-2-to-3-years-311226010560",
-   "location": "Bengaluru, India",
+  "nk-9cb370e91f": {
+   "added": "2027-01-01",
+   "company": "Forward Eye Technologies",
+   "role": "iOS Developer - Flutter/SWIFT",
+   "url": "https://www.naukri.com/job-listings-ios-developer-flutter-swift-forward-eye-technologies-noida-3-to-8-years-311226918722",
+   "location": "Noida, India",
    "workplace": "onsite",
    "roleType": "flutter",
    "fit": "C",
@@ -38,13 +56,13 @@
    "source": "Auto: Naukri",
    "applyType": "Naukri",
    "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-31."
+   "notes": "Found by the morning pipeline 2027-01-01. Posted: 2026-12-31."
   },
-  "nk-9b9b55e71a": {
-   "added": "2026-12-31",
-   "company": "Grm Academy And Consultant",
+  "nk-fbc05641a4": {
+   "added": "2027-01-01",
+   "company": "Kaspon",
    "role": "Flutter Developer",
-   "url": "https://www.naukri.com/job-listings-flutter-developer-grm-academy-and-consultant-chennai-5-to-8-years-311226009240",
+   "url": "https://www.naukri.com/job-listings-flutter-developer-kaspontech-techworks-chennai-2-to-3-years-311226916625",
    "location": "Chennai, India",
    "workplace": "onsite",
    "roleType": "flutter",
@@ -56,14 +74,14 @@
    "source": "Auto: Naukri",
    "applyType": "Naukri",
    "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-31."
+   "notes": "Found by the morning pipeline 2027-01-01. Posted: 2026-12-31."
   },
-  "nk-fbed5030a3": {
-   "added": "2026-12-31",
-   "company": "Jay Management Consultancy",
-   "role": "Flutter Mobile Developer Android & iOS - Vadodara  based Techies ONLY",
-   "url": "https://www.naukri.com/job-listings-flutter-mobile-developer-android-ios-vadodara-based-techies-only-jay-management-consultancy-vadodara-2-to-4-years-301226027966",
-   "location": "Vadodara, India",
+  "nk-7c74e4bec1": {
+   "added": "2027-01-01",
+   "company": "Appscrip",
+   "role": "Flutter Developer Mobile App Designing",
+   "url": "https://www.naukri.com/job-listings-flutter-developer-mobile-app-designing-appscrip-kolkata-2-to-4-years-311226916041",
+   "location": "Kolkata, India",
    "workplace": "onsite",
    "roleType": "flutter",
    "fit": "C",
@@ -74,14 +92,14 @@
    "source": "Auto: Naukri",
    "applyType": "Naukri",
    "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-30."
+   "notes": "Found by the morning pipeline 2027-01-01. Posted: 2026-12-31."
   },
-  "nk-38ed30a114": {
-   "added": "2026-12-31",
-   "company": "Moxieit Digital",
-   "role": "Flutter Developer",
-   "url": "https://www.naukri.com/job-listings-flutter-developer-moxieit-digital-hyderabad-5-to-10-years-301226926132",
-   "location": "Hyderabad, India",
+  "nk-cf2d9179b1": {
+   "added": "2027-01-01",
+   "company": "Suktha Solutions",
+   "role": "Mobile App Developer (Flutter)",
+   "url": "https://suktha.com/careers/",
+   "location": "Bengaluru, India",
    "workplace": "onsite",
    "roleType": "flutter",
    "fit": "C",
@@ -92,29 +110,7 @@
    "source": "Auto: Naukri",
    "applyType": "Naukri",
    "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-30."
-  },
-  "ib-531d489c05": {
-   "added": "2026-12-31",
-   "company": "Devsig Technologies",
-   "role": "Senior Flutter / Android Developer",
-   "url": "https://devsig.com/careers.html",
-   "location": "India",
-   "workplace": "remote",
-   "roleType": "flutter",
-   "fit": "A",
-   "exp": "3+ yrs",
-   "jd": "3+ years Flutter and native Kotlin. Platform channels preferred. DEV-ENG-FLUTTER.",
-   "mustHave": [
-    "Flutter",
-    "Kotlin",
-    "Platform channels"
-   ],
-   "goodToHave": [],
-   "source": "Auto: Inbox",
-   "applyType": "Inbox",
-   "status": "shortlisted",
-   "notes": "Found by the morning pipeline 2026-12-31. Posted: 2026-12-24."
+   "notes": "Found by the morning pipeline 2027-01-01. Posted: 2026-12-31."
   }
  }
 }

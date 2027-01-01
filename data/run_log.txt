@@ -1,2 +1,101 @@
+greenhouse/tide: 78
+greenhouse/nascompany: 404
+greenhouse/degreed: 0
+greenhouse/pistontechnologies: 5
+greenhouse/banyansoftware: 39
+greenhouse/invertase: 404
+greenhouse/expressvpn: 404
+greenhouse/aspire: 404
+greenhouse/instawork: 51
+greenhouse/headoutcareers: 404
+greenhouse/emergentlabsinc: 22
+greenhouse/thoughtworksreferral: 404
+greenhouse/glance: 24
+greenhouse/udemybedi: 0
+greenhouse/upwork: 5
+greenhouse/founderandlightning: 404
+greenhouse/apadmi: 4
+greenhouse/growwreferrals: 1
+greenhouse/groww: 9
+greenhouse/capco: 659
+greenhouse/talkdesk2: 41
+greenhouse/razorpaysoftwareprivatelimited: 16
+greenhouse/databricks: 683
+lever/cred: 12
+lever/jobgether: 1016
+lever/smart-working-solutions: 8
+lever/weekdayworks: 60
+lever/xagroup: 404
+lever/meesho: 61
+lever/zeta: 31
+lever/paytm: 189
+ashby/FlutterFlow: 3
+ashby/supabase: 76
+ashby/ramp: 175
+workable/weekday-1: 861
+workable/netguru: 24
+workable/youtrip: 64
+smartrecruiters/Attain1: 1
+smartrecruiters/Avaloq: 0
+recruitee/ember: 22
+indeed 'flutter developer' India: 1
+indeed 'flutter developer' Mumbai: 0
+indeed 'flutter developer' Bengaluru: 0
+indeed 'flutter developer' Pune: 0
+indeed 'flutter developer' Hyderabad: 0
+indeed 'flutter developer' Remote: 0
+indeed 'senior flutter' India: 0
+indeed 'senior flutter' Mumbai: 0
+indeed 'senior flutter' Bengaluru: 0
+indeed 'senior flutter' Pune: 0
+indeed 'senior flutter' Hyderabad: 0
+indeed 'senior flutter' Remote: 0
+indeed 'flutter engineer' India: 0
+indeed 'flutter engineer' Mumbai: 0
+indeed 'flutter engineer' Bengaluru: 0
+indeed 'flutter engineer' Pune: 0
+indeed 'flutter engineer' Hyderabad: 0
+indeed 'flutter engineer' Remote: 0
+indeed 'mobile developer' India: 6
+indeed 'mobile developer' Mumbai: 1
+indeed 'mobile developer' Bengaluru: 0
+indeed 'mobile developer' Pune: 1
+indeed 'mobile developer' Hyderabad: 2
+indeed 'mobile developer' Remote: 1
+indeed 'mobile engineer' India: 35
+indeed 'mobile engineer' Mumbai: 0
+indeed 'mobile engineer' Bengaluru: 6
+indeed 'mobile engineer' Pune: 6
+indeed 'mobile engineer' Hyderabad: 6
+indeed 'mobile engineer' Remote: 3
+linkedin 'flutter developer' India: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter developer' Mumbai: 0 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin 'flutter developer' Bengaluru: 10 errors={'linkedin': 'response status code 429 (blocked: use a proxy)'}
+linkedin: stopped remaining queries after 3 consecutive 429 rate-limits
+naukri 'flutter developer' India: 60
+naukri 'flutter developer' Mumbai: 9
+naukri 'flutter developer' Bengaluru: 17
+naukri 'flutter developer' Pune: 8
+naukri 'flutter developer' Hyderabad: 13
+naukri 'senior flutter' India: 60
+naukri 'senior flutter' Mumbai: 60
+naukri 'senior flutter' Bengaluru: 60
+naukri 'senior flutter' Pune: 60
+naukri 'senior flutter' Hyderabad: 60
+naukri 'flutter engineer' India: 0
+naukri 'flutter engineer' Mumbai: 0
+naukri 'flutter engineer' Bengaluru: 0
+naukri 'flutter engineer' Pune: 0
+naukri 'flutter engineer' Hyderabad: 0
+naukri 'mobile developer' India: 60
+naukri 'mobile developer' Mumbai: 13
+naukri 'mobile developer' Bengaluru: 56
+naukri 'mobile developer' Pune: 18
+naukri 'mobile developer' Hyderabad: 23
+naukri 'mobile engineer' India: 60
+naukri 'mobile engineer' Mumbai: 11
+naukri 'mobile engineer' Bengaluru: 30
+naukri 'mobile engineer' Pune: 9
+naukri 'mobile engineer' Hyderabad: 16
 inbox/flutter_leads.json: 1/1 Flutter leads
-raw=1 new=1 skipped=0
+raw=4735 new=6 skipped=4728
